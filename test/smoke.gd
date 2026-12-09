@@ -62,15 +62,37 @@ func _run() -> void:
 	game._update_ambient(1.0)
 	assert(game.mid_sprites[0].position.x < mid_x_before)
 	game.phase = 1
+	game.last_wave_announced = 1
+	var question_time_before: float = game.question_timer
+	game._process(0.016)
+	assert(game.question_timer < question_time_before)
+	game.bullets.clear()
 	game.fire_timer = 0.0
 	game._update_player(0.016)
 	assert(game.bullets.size() == 2)
 	var answer_index: int = game.answer_options.find(game._question_answer(game.current_question))
 	var score_before_answer: int = game.score
+	game.bullets.clear()
+	game.enemies.append({"pos": game.player_pos + Vector2(42, 0), "radius": 14.0, "hp": 100.0})
 	game._answer_question(answer_index)
 	assert(game.correct_answers == 1)
 	assert(game.score > score_before_answer)
-	assert(game.bullets.size() == 3 and int(game.bullets[-1].damage) == 18)
+	assert(game.bullets.size() == 1 and int(game.bullets[-1].damage) == 18)
+	game._check_player_bullets()
+	assert(is_equal_approx(float(game.enemies[0].hp), 82.0))
+	game.enemies.clear()
+	game.question_feedback_timer = 0.0
+	game.bullets.clear()
+	game.enemy_bullets.clear()
+	game.enemies.append({"pos": game.player_pos + Vector2(42, 0), "radius": 14.0, "hp": 100.0})
+	var wrong_answer_index: int = (answer_index + 1) % game.answer_options.size()
+	game._answer_question(wrong_answer_index)
+	assert(game.wrong_answers == 1)
+	assert(game.bullets.is_empty())
+	game._check_player_bullets()
+	assert(is_equal_approx(float(game.enemies[0].hp), 100.0))
+	game.enemies.clear()
+	game.enemy_bullets.clear()
 	game.question_feedback_timer = 0.0
 	game.enemy_bullets.append({"pos": game.player_pos + Vector2(14, 0), "vel": Vector2.ZERO, "life": 1.0, "size": 7.0})
 	game._check_enemy_bullets()

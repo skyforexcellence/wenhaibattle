@@ -364,6 +364,7 @@ func _process(delta: float) -> void:
 		if intro_timer <= 0:
 			phase = Phase.PLAYING
 	elif phase == Phase.PLAYING or phase == Phase.BOSS:
+		_update_questions(dt)
 		_update_player(dt)
 		_update_projectiles(dt)
 		_update_enemies(dt)
@@ -1103,6 +1104,7 @@ func _draw() -> void:
 	_draw_controls_guide()
 	if dialogue_timer > 0 and dialogue != "":
 		_draw_dialogue()
+	_draw_question_panel()
 	if phase == Phase.INTRO:
 		_draw_center_overlay(I18n.t("intro.title"), I18n.t("intro.subtitle"), I18n.t("intro.hint"))
 	elif phase == Phase.TRANSITION:
