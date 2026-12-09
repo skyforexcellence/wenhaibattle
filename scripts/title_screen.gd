@@ -117,6 +117,6 @@ func _draw() -> void:
 	draw_string(UI_FONT, Vector2(112, 557), "WASD／方向鍵移動　·　1–4 選擇答案", HORIZONTAL_ALIGNMENT_LEFT, 570, 16, Color("#f0efe5"))
 	draw_string(UI_FONT, Vector2(112, 585), "觸控：拖曳移動，點選答案　·　Esc 暫停", HORIZONTAL_ALIGNMENT_LEFT, 570, 15, Color("#c0cec8"))
 	draw_string(UI_FONT, Vector2(112, 628), "高頻字　／　通假字　／　古今異義", HORIZONTAL_ALIGNMENT_LEFT, 570, 14, Color("#d4d8ce"))
-	draw_string(MEDIUM_FONT, Vector2(878, 565), "執卷破陣　・　書生", HORIZONTAL_ALIGNMENT_CENTER, 246, 17, Color("#f1dfaa"))
+	draw_string(MEDIUM_FONT, Vector2(878, 565), "執卷破陣　・　卓星書生", HORIZONTAL_ALIGNMENT_CENTER, 246, 17, Color("#f1dfaa"))
 	draw_string(UI_FONT, Vector2(878, 592), "長按／拖曳即可穿行墨海", HORIZONTAL_ALIGNMENT_CENTER, 246, 13, Color("#d0d8d1"))
 	draw_string(MEDIUM_FONT, Vector2(0, 43), "最高紀錄　%06d" % best_score, HORIZONTAL_ALIGNMENT_CENTER, W, 15, Color("#e7d8b0"))

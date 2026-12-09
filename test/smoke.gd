@@ -173,6 +173,8 @@ func _run() -> void:
 	assert(game.weapon_level == level_before_overflow)
 	# Locale is deliberately pinned to Traditional Chinese.
 	assert(root.get_node("I18n").get_locale() == "zh-TW")
+	assert(root.get_node("I18n").t("hud.pilot") == "卓星書生")
+	assert(root.get_node("I18n").t("dialogue.intro").begins_with("卓星書生："))
 	assert(game.dialogue == root.get_node("I18n").t("dialogue.bone_energy"))
 	game._spawn_bone(Vector2(700, 200))
 	game._update_pickups(100.0)
