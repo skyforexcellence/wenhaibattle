@@ -1,9 +1,10 @@
 ; Engine configuration file.
-; Generated for Space Dogfighter
+; Generated for 文海破陣
 config_version=5
 
 [application]
-config/name="Space Dogfighter"
+config/name="文海破陣"
+config/icon="res://assets/share/favicon_128.png"
 run/main_scene="res://scenes/title_screen.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 boot_splash/bg_color=Color(0.012, 0.008, 0.025, 1)
@@ -35,3 +36,6 @@ textures/default_filters/use_nearest_mipmap_filter=false
 
 [audio]
 driver/enable_input=false
+
+[editor]
+import/use_multiple_threads=false

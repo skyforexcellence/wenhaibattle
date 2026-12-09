@@ -1,6 +1,18 @@
 {
   "version": 2,
   "groups": {
+    "fonts": {
+      "name": "Fonts",
+      "order": 20
+    },
+    "game": {
+      "name": "Game",
+      "order": 30
+    },
+    "share": {
+      "name": "Share",
+      "order": 40
+    },
     "template": {
       "name": "Template",
       "order": 0
@@ -8,13 +20,109 @@
   },
   "bundles": {},
   "assets": {
+    "assets/fonts/NotoSansTC-VF.subset.ttf": {
+      "path": "/manus-storage/public/game/sha256/b41a36b4416ee15cb97e5f124162f5b01c53043966f9145b256da3364ef29de3.ttf",
+      "sha256": "sha256:b41a36b4416ee15cb97e5f124162f5b01c53043966f9145b256da3364ef29de3",
+      "size": 871048,
+      "assetType": "font",
+      "groupId": "fonts",
+      "used": true
+    },
+    "assets/game/boss.png": {
+      "path": "/manus-storage/public/game/sha256/d0cb1991f7e09403a8a4b37d4acf6cf1b6e8f0878cce9f54035d549c2404a5eb.png",
+      "sha256": "sha256:d0cb1991f7e09403a8a4b37d4acf6cf1b6e8f0878cce9f54035d549c2404a5eb",
+      "size": 5555667,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/enemy.png": {
+      "path": "/manus-storage/public/game/sha256/763a49a9b8899a2c6e2cb917167d84319e84224c25f903718b460d647a96b94c.png",
+      "sha256": "sha256:763a49a9b8899a2c6e2cb917167d84319e84224c25f903718b460d647a96b94c",
+      "size": 4301851,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/ink_sea.png": {
+      "path": "/manus-storage/public/game/sha256/1bb2d8c093d4fc4084d7772b2b781793f5e0e73d1db8140cbec7bc3b179f0fb9.png",
+      "sha256": "sha256:1bb2d8c093d4fc4084d7772b2b781793f5e0e73d1db8140cbec7bc3b179f0fb9",
+      "size": 4615213,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/runtime_boss.png": {
+      "path": "/manus-storage/public/game/sha256/507399fddbe55b4a7ec7f9b047ecaf84e7f86823c8c169e4826b3807398bbc41.png",
+      "sha256": "sha256:507399fddbe55b4a7ec7f9b047ecaf84e7f86823c8c169e4826b3807398bbc41",
+      "size": 1089006,
+      "assetType": "image",
+      "groupId": "game",
+      "used": true
+    },
+    "assets/game/runtime_enemy.png": {
+      "path": "/manus-storage/public/game/sha256/1443807bf3241d255048aec0305293bb6e41ff826a8dcf094b31676045b7b619.png",
+      "sha256": "sha256:1443807bf3241d255048aec0305293bb6e41ff826a8dcf094b31676045b7b619",
+      "size": 541366,
+      "assetType": "image",
+      "groupId": "game",
+      "used": true
+    },
+    "assets/game/runtime_ink_sea.png": {
+      "path": "/manus-storage/public/game/sha256/b97a85cad08115efeaa89df5936259f0378bc0040fc5a9adb6316f5e22a927f9.png",
+      "sha256": "sha256:b97a85cad08115efeaa89df5936259f0378bc0040fc5a9adb6316f5e22a927f9",
+      "size": 1814819,
+      "assetType": "image",
+      "groupId": "game",
+      "used": true
+    },
+    "assets/game/runtime_scholar.png": {
+      "path": "/manus-storage/public/game/sha256/c4d74393848fb20a130fbcee30514a1979c3d5ed32b89c0c475c672a7703b627.png",
+      "sha256": "sha256:c4d74393848fb20a130fbcee30514a1979c3d5ed32b89c0c475c672a7703b627",
+      "size": 481109,
+      "assetType": "image",
+      "groupId": "game",
+      "used": true
+    },
+    "assets/game/scholar.png": {
+      "path": "/manus-storage/public/game/sha256/27c7c65dc3ba2bc6a9ce5554ebc07ebf2a6134937c9269496733dfe63fe1d7f5.png",
+      "sha256": "sha256:27c7c65dc3ba2bc6a9ce5554ebc07ebf2a6134937c9269496733dfe63fe1d7f5",
+      "size": 3691372,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/share/favicon.png": {
+      "path": "/manus-storage/public/game/sha256/c116af216b41aa30f927f2046bd101a7777a42a7deb340200fbccfff3aacb2c1.png",
+      "sha256": "sha256:c116af216b41aa30f927f2046bd101a7777a42a7deb340200fbccfff3aacb2c1",
+      "size": 4161355,
+      "assetType": "image",
+      "groupId": "share",
+      "used": false
+    },
+    "assets/share/favicon_128.png": {
+      "path": "/manus-storage/public/game/sha256/00f3b5df04c67d2d9ce7a805932e01d6306674942fb9faa985fb4b0985127fa9.png",
+      "sha256": "sha256:00f3b5df04c67d2d9ce7a805932e01d6306674942fb9faa985fb4b0985127fa9",
+      "size": 21761,
+      "assetType": "image",
+      "groupId": "share",
+      "used": true
+    },
+    "assets/share/og.png": {
+      "path": "/manus-storage/public/game/sha256/be53e92769116c60debe8305e577d4325e0f1d054efe4fe3179ce3cc74271d46.png",
+      "sha256": "sha256:be53e92769116c60debe8305e577d4325e0f1d054efe4fe3179ce3cc74271d46",
+      "size": 7625077,
+      "assetType": "image",
+      "groupId": "share",
+      "used": true
+    },
     "assets/template/ai_drone.webp": {
       "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/04/game-template/game-bullet-hell/1.0.1/9670e95c1344c4eea1d82f943ea2ac30805d07158efe06d655bf0d17ec56e3fb/assets/template/ai_drone.webp",
       "sha256": "sha256:9670e95c1344c4eea1d82f943ea2ac30805d07158efe06d655bf0d17ec56e3fb",
       "size": 16626,
       "assetType": "image",
       "groupId": "template",
-      "used": true
+      "used": false
     },
     "assets/template/ai_mothership.webp": {
       "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/04/game-template/game-bullet-hell/1.0.1/670f31e7f3b931a833e15a94a62868b4ceb5b64389e204add69352f56546321f/assets/template/ai_mothership.webp",
@@ -22,7 +130,7 @@
       "size": 80710,
       "assetType": "image",
       "groupId": "template",
-      "used": true
+      "used": false
     },
     "assets/template/audio/explosion.ogg": {
       "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/04/game-template/game-bullet-hell/1.0.1/ab256dfd22b760c1ccc9f58ecdb06749a2a5b19a42d8f1733539e5850a200975/assets/template/audio/explosion.ogg",
@@ -62,7 +170,7 @@
       "size": 30286,
       "assetType": "image",
       "groupId": "template",
-      "used": true
+      "used": false
     },
     "assets/template/elite_boss_barrage.webp": {
       "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/04/game-template/game-bullet-hell/1.0.1/7e1e4a6e27f8b4a18932857e806c12ffb7127869b844bb72fcdc4114ad177e86/assets/template/elite_boss_barrage.webp",
@@ -70,7 +178,7 @@
       "size": 67744,
       "assetType": "image",
       "groupId": "template",
-      "used": true
+      "used": false
     },
     "assets/template/elite_boss_geometry.webp": {
       "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/04/game-template/game-bullet-hell/1.0.1/d306d7625d86b99805218c307d2d5df409ddd8bb1293075799b1832f290724f6/assets/template/elite_boss_geometry.webp",
@@ -78,7 +186,7 @@
       "size": 74986,
       "assetType": "image",
       "groupId": "template",
-      "used": true
+      "used": false
     },
     "assets/template/elite_boss_laser.webp": {
       "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/04/game-template/game-bullet-hell/1.0.1/dcb226f78cacbe20eb9d8f5159d65ef3eedfc1597a7a84fdd2f273602e335174/assets/template/elite_boss_laser.webp",
@@ -86,12 +194,28 @@
       "size": 51650,
       "assetType": "image",
       "groupId": "template",
-      "used": true
+      "used": false
     },
     "assets/template/fonts/Exo2-VF.subset.woff2": {
       "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/25/game-template/game-bullet-hell/2026.09.25-typography-v1/7dd9d9a08bca3097f107c089b8b1f12ed1e99330a04243220f8d187da9f491ed/assets/template/fonts/Exo2-VF.subset.woff2",
       "sha256": "sha256:7dd9d9a08bca3097f107c089b8b1f12ed1e99330a04243220f8d187da9f491ed",
       "size": 55012,
+      "assetType": "font",
+      "groupId": "template",
+      "used": true
+    },
+    "assets/template/fonts/ManusCC0-Bold.woff2": {
+      "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/30/48c1f3452238f29eb1fe4b8bddfe8fd4045045a5c26657307b8862993488148e.bin",
+      "sha256": "sha256:48c1f3452238f29eb1fe4b8bddfe8fd4045045a5c26657307b8862993488148e",
+      "size": 10308,
+      "assetType": "font",
+      "groupId": "template",
+      "used": true
+    },
+    "assets/template/fonts/ManusCC0SansCJKSC-Bold.woff2": {
+      "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/30/1f36038ab04123370c72fda640a309e374b58cc3121c493f129e38a53a4225f0.bin",
+      "sha256": "sha256:1f36038ab04123370c72fda640a309e374b58cc3121c493f129e38a53a4225f0",
+      "size": 951448,
       "assetType": "font",
       "groupId": "template",
       "used": true
@@ -110,7 +234,7 @@
       "size": 52268,
       "assetType": "image",
       "groupId": "template",
-      "used": true
+      "used": false
     },
     "assets/template/star_graveyard_mid.webp": {
       "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/04/game-template/game-bullet-hell/1.0.1/7ba46b9df1c9a1042f3fb3bea3691d24c0098dbb167fb1e690904fb8bb0b0c70/assets/template/star_graveyard_mid.webp",
@@ -118,7 +242,7 @@
       "size": 211018,
       "assetType": "image",
       "groupId": "template",
-      "used": true
+      "used": false
     },
     "assets/template/star_graveyard_near.webp": {
       "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/04/game-template/game-bullet-hell/1.0.1/681d2776cd436ad57a1876d3d864b28d816e8ef0bb34caadd18610734ea5dabc/assets/template/star_graveyard_near.webp",
@@ -126,23 +250,7 @@
       "size": 156040,
       "assetType": "image",
       "groupId": "template",
-      "used": true
-    },
-    "assets/template/fonts/ManusCC0-Bold.woff2": {
-      "assetType": "font",
-      "groupId": "template",
-      "used": true,
-      "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/30/48c1f3452238f29eb1fe4b8bddfe8fd4045045a5c26657307b8862993488148e.bin",
-      "sha256": "sha256:48c1f3452238f29eb1fe4b8bddfe8fd4045045a5c26657307b8862993488148e",
-      "size": 10308
-    },
-    "assets/template/fonts/ManusCC0SansCJKSC-Bold.woff2": {
-      "assetType": "font",
-      "groupId": "template",
-      "used": true,
-      "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/30/1f36038ab04123370c72fda640a309e374b58cc3121c493f129e38a53a4225f0.bin",
-      "sha256": "sha256:1f36038ab04123370c72fda640a309e374b58cc3121c493f129e38a53a4225f0",
-      "size": 951448
+      "used": false
     }
   }
 }

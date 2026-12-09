@@ -1,0 +1,1020 @@
+{
+  "schema": "manus.game.release/v1",
+  "engineVersion": "4.7.2.stable.official.ed1daf0bf",
+  "inputs": {
+    "objectFormat": "sha1",
+    "tree": "35f660eabb5c82d921ef9b41359055c5dc087be7",
+    "entries": [
+      {
+        "path": ".gitignore",
+        "type": "file",
+        "mode": "100644",
+        "object": "c98dfbe659b8f3b0397fda3bec07db7d19fd4da4"
+      },
+      {
+        "path": ".manus-game-template.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "9da8993b09adfcae1108f6d437f3d6f6cf69bab8"
+      },
+      {
+        "path": ".manus-starter-init.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "848f1a7c8393f1c2b4986a02fb185eddb62d2cc9"
+      },
+      {
+        "path": "README.md",
+        "type": "file",
+        "mode": "100644",
+        "object": "498a109280fe71e82debd438e7dddfacebddeb7d"
+      },
+      {
+        "path": "assets.lock.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "1aa41cfc2b10b20c341101ea2c2f1511269f2c50"
+      },
+      {
+        "path": "assets/data/terms.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "03c8a52949b8b06207e8615636bf883da404a35f"
+      },
+      {
+        "path": "assets/fonts/NotoSansTC-OFL.txt",
+        "type": "file",
+        "mode": "100644",
+        "object": "1c9f43281b8f216c5461fe9ac729afbade7724e4"
+      },
+      {
+        "path": "assets/fonts/NotoSansTC-VF.subset.ttf",
+        "type": "managed",
+        "sha256": "sha256:b41a36b4416ee15cb97e5f124162f5b01c53043966f9145b256da3364ef29de3"
+      },
+      {
+        "path": "assets/fonts/NotoSansTC-VF.subset.ttf.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "810ffbcbfff392c3139d7ffa37adfc8086253fc8"
+      },
+      {
+        "path": "assets/fonts/noto_sans_tc_bold.tres",
+        "type": "file",
+        "mode": "100644",
+        "object": "ed5757157019129f54b0a9fa35225ea3a10afa8f"
+      },
+      {
+        "path": "assets/fonts/noto_sans_tc_medium.tres",
+        "type": "file",
+        "mode": "100644",
+        "object": "ec1a6bc95a5126f554342d920ae9265ded885514"
+      },
+      {
+        "path": "assets/fonts/noto_sans_tc_regular.tres",
+        "type": "file",
+        "mode": "100644",
+        "object": "41c73a782a3d2a79c81287221b597bc87358beb4"
+      },
+      {
+        "path": "assets/game/boss.png",
+        "type": "managed",
+        "sha256": "sha256:d0cb1991f7e09403a8a4b37d4acf6cf1b6e8f0878cce9f54035d549c2404a5eb"
+      },
+      {
+        "path": "assets/game/boss.png.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "c269d17aa785576114777367ceecbc42acc54021"
+      },
+      {
+        "path": "assets/game/enemy.png",
+        "type": "managed",
+        "sha256": "sha256:763a49a9b8899a2c6e2cb917167d84319e84224c25f903718b460d647a96b94c"
+      },
+      {
+        "path": "assets/game/enemy.png.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "072afe045f0cef112af2462408ebd2624bd08707"
+      },
+      {
+        "path": "assets/game/ink_sea.png",
+        "type": "managed",
+        "sha256": "sha256:1bb2d8c093d4fc4084d7772b2b781793f5e0e73d1db8140cbec7bc3b179f0fb9"
+      },
+      {
+        "path": "assets/game/ink_sea.png.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "9787226ec7d236265a436a040a7cbb6e4f1fff58"
+      },
+      {
+        "path": "assets/game/runtime_boss.png",
+        "type": "managed",
+        "sha256": "sha256:507399fddbe55b4a7ec7f9b047ecaf84e7f86823c8c169e4826b3807398bbc41"
+      },
+      {
+        "path": "assets/game/runtime_boss.png.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "c4656918ba00389472b05eca15f6063a0c0134b1"
+      },
+      {
+        "path": "assets/game/runtime_enemy.png",
+        "type": "managed",
+        "sha256": "sha256:1443807bf3241d255048aec0305293bb6e41ff826a8dcf094b31676045b7b619"
+      },
+      {
+        "path": "assets/game/runtime_enemy.png.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "588982ec98a9a23eae4ec031d0e7f04244b49f7e"
+      },
+      {
+        "path": "assets/game/runtime_ink_sea.png",
+        "type": "managed",
+        "sha256": "sha256:b97a85cad08115efeaa89df5936259f0378bc0040fc5a9adb6316f5e22a927f9"
+      },
+      {
+        "path": "assets/game/runtime_ink_sea.png.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "12a6bde23be815be776658edfeb12d4899b982fd"
+      },
+      {
+        "path": "assets/game/runtime_scholar.png",
+        "type": "managed",
+        "sha256": "sha256:c4d74393848fb20a130fbcee30514a1979c3d5ed32b89c0c475c672a7703b627"
+      },
+      {
+        "path": "assets/game/runtime_scholar.png.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "ed22709d52489e4d97a0e828561f86521a0c9b9b"
+      },
+      {
+        "path": "assets/game/scholar.png",
+        "type": "managed",
+        "sha256": "sha256:27c7c65dc3ba2bc6a9ce5554ebc07ebf2a6134937c9269496733dfe63fe1d7f5"
+      },
+      {
+        "path": "assets/game/scholar.png.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "a766726bdd89da938bf885556a60fc0cd9b98800"
+      },
+      {
+        "path": "assets/share/favicon.png",
+        "type": "managed",
+        "sha256": "sha256:c116af216b41aa30f927f2046bd101a7777a42a7deb340200fbccfff3aacb2c1"
+      },
+      {
+        "path": "assets/share/favicon.png.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "94dcfd4e042cb21eb65c3f870133a8c2b9f1f52a"
+      },
+      {
+        "path": "assets/share/favicon_128.png",
+        "type": "managed",
+        "sha256": "sha256:00f3b5df04c67d2d9ce7a805932e01d6306674942fb9faa985fb4b0985127fa9"
+      },
+      {
+        "path": "assets/share/favicon_128.png.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "f71ce939524eda8b499696eba4f74a424ce9f8e8"
+      },
+      {
+        "path": "assets/share/og.png",
+        "type": "managed",
+        "sha256": "sha256:be53e92769116c60debe8305e577d4325e0f1d054efe4fe3179ce3cc74271d46"
+      },
+      {
+        "path": "assets/share/og.png.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "c6fd21e4585a93ed1e48b0c5d009cfe525786046"
+      },
+      {
+        "path": "assets/template/ai_drone.webp",
+        "type": "managed",
+        "sha256": "sha256:9670e95c1344c4eea1d82f943ea2ac30805d07158efe06d655bf0d17ec56e3fb"
+      },
+      {
+        "path": "assets/template/ai_drone.webp.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "4f01726e6c2e63021e81d0007aadf85dd6c2cd24"
+      },
+      {
+        "path": "assets/template/ai_mothership.webp",
+        "type": "managed",
+        "sha256": "sha256:670f31e7f3b931a833e15a94a62868b4ceb5b64389e204add69352f56546321f"
+      },
+      {
+        "path": "assets/template/ai_mothership.webp.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "0f1da1e3d1314013dc7e270a5da9bc16f2c6821a"
+      },
+      {
+        "path": "assets/template/audio/explosion.ogg",
+        "type": "managed",
+        "sha256": "sha256:ab256dfd22b760c1ccc9f58ecdb06749a2a5b19a42d8f1733539e5850a200975"
+      },
+      {
+        "path": "assets/template/audio/explosion.ogg.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "218ebffb3b80cc7fd852a48df29407f14764246b"
+      },
+      {
+        "path": "assets/template/audio/hit.ogg",
+        "type": "managed",
+        "sha256": "sha256:50650c1555ddf26705b9133eda2829a316d4298bcdc39aa3fd282d4aa3468712"
+      },
+      {
+        "path": "assets/template/audio/hit.ogg.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "d333654ed20eefd12b80b1d452f56a0561f4d933"
+      },
+      {
+        "path": "assets/template/audio/shoot.ogg",
+        "type": "managed",
+        "sha256": "sha256:e3885aefde5f03636e557a0b724d75eb5ae0d63351cac7a1f95426a33ef7940c"
+      },
+      {
+        "path": "assets/template/audio/shoot.ogg.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "6107737920b98a34cf0b8c9095dca9b8f2f61658"
+      },
+      {
+        "path": "assets/template/audio/stargrave_battle.ogg",
+        "type": "managed",
+        "sha256": "sha256:5b47f61f2606e87ff310168df75ad466ab2f12fc27521b54a2ab980c4e6dfd07"
+      },
+      {
+        "path": "assets/template/audio/stargrave_battle.ogg.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "83d12f9224aebdbb7cda64d3b739a86a7c8b394a"
+      },
+      {
+        "path": "assets/template/dog_ship.webp",
+        "type": "managed",
+        "sha256": "sha256:566fb270ab3f8681b18de157ec9a0ca7e7d066c3451d12bb2678de96b0577b27"
+      },
+      {
+        "path": "assets/template/dog_ship.webp.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "06cd6c0c37e79d8c07315c55e979d854a75295fa"
+      },
+      {
+        "path": "assets/template/elite_boss_barrage.webp",
+        "type": "managed",
+        "sha256": "sha256:7e1e4a6e27f8b4a18932857e806c12ffb7127869b844bb72fcdc4114ad177e86"
+      },
+      {
+        "path": "assets/template/elite_boss_barrage.webp.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "657db923bb8c2c065a99680c570a23477c04f62f"
+      },
+      {
+        "path": "assets/template/elite_boss_geometry.webp",
+        "type": "managed",
+        "sha256": "sha256:d306d7625d86b99805218c307d2d5df409ddd8bb1293075799b1832f290724f6"
+      },
+      {
+        "path": "assets/template/elite_boss_geometry.webp.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "6ce6f569b0d4c3e07d64c2c1c3ec5c6cb40f3585"
+      },
+      {
+        "path": "assets/template/elite_boss_laser.webp",
+        "type": "managed",
+        "sha256": "sha256:dcb226f78cacbe20eb9d8f5159d65ef3eedfc1597a7a84fdd2f273602e335174"
+      },
+      {
+        "path": "assets/template/elite_boss_laser.webp.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "b199070b0a80707abb2046f7a1009ee152186475"
+      },
+      {
+        "path": "assets/template/fonts/Exo2-OFL.txt",
+        "type": "file",
+        "mode": "100644",
+        "object": "5bec9840d2e0df42d80d6fac55279d1d5e5b9199"
+      },
+      {
+        "path": "assets/template/fonts/Exo2-VF.subset.woff2",
+        "type": "managed",
+        "sha256": "sha256:7dd9d9a08bca3097f107c089b8b1f12ed1e99330a04243220f8d187da9f491ed"
+      },
+      {
+        "path": "assets/template/fonts/Exo2-VF.subset.woff2.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "471c8157d6b6b33760d73cb55c8dcf1cfd42dc7a"
+      },
+      {
+        "path": "assets/template/fonts/ManusCC0-Bold.woff2",
+        "type": "managed",
+        "sha256": "sha256:48c1f3452238f29eb1fe4b8bddfe8fd4045045a5c26657307b8862993488148e"
+      },
+      {
+        "path": "assets/template/fonts/ManusCC0-Bold.woff2.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "1c4c294d4a57ffd01993e73d57d01e007f417320"
+      },
+      {
+        "path": "assets/template/fonts/ManusCC0-CC0.txt",
+        "type": "file",
+        "mode": "100644",
+        "object": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+      },
+      {
+        "path": "assets/template/fonts/ManusCC0SansCJKSC-Bold.woff2",
+        "type": "managed",
+        "sha256": "sha256:1f36038ab04123370c72fda640a309e374b58cc3121c493f129e38a53a4225f0"
+      },
+      {
+        "path": "assets/template/fonts/ManusCC0SansCJKSC-Bold.woff2.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "844225e7335acbde57a68ef9e38f43fa074854e6"
+      },
+      {
+        "path": "assets/template/fonts/ManusCC0SansCJKSC-CC0.txt",
+        "type": "file",
+        "mode": "100644",
+        "object": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+      },
+      {
+        "path": "assets/template/fonts/NotoSansSC-OFL.txt",
+        "type": "file",
+        "mode": "100644",
+        "object": "1c9f43281b8f216c5461fe9ac729afbade7724e4"
+      },
+      {
+        "path": "assets/template/fonts/NotoSansSC-VF.subset.woff2",
+        "type": "managed",
+        "sha256": "sha256:38f4c5f927f746b3dfa4c3a5d7edf0b7a3e828e27438418fa54f9e1565289412"
+      },
+      {
+        "path": "assets/template/fonts/NotoSansSC-VF.subset.woff2.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "c23f4cca028c03ae6fb730ef3577c6538e3dc476"
+      },
+      {
+        "path": "assets/template/fonts/SOURCES.md",
+        "type": "file",
+        "mode": "100644",
+        "object": "a639846f357aee3fa2b5717cc04957d015381a1b"
+      },
+      {
+        "path": "assets/template/fonts/display/display_bold.tres",
+        "type": "file",
+        "mode": "100644",
+        "object": "5b48b3f48447c04be19a9494f126ccb92baec65b"
+      },
+      {
+        "path": "assets/template/fonts/display/display_title.tres",
+        "type": "file",
+        "mode": "100644",
+        "object": "55d114e98b3a5407bbfbab91dd071117c18b6008"
+      },
+      {
+        "path": "assets/template/fonts/noto_sans_sc_bold.tres",
+        "type": "file",
+        "mode": "100644",
+        "object": "194d432564c93ceff8bfd20db08123a25f506955"
+      },
+      {
+        "path": "assets/template/fonts/noto_sans_sc_medium.tres",
+        "type": "file",
+        "mode": "100644",
+        "object": "083693f73a6b0b144e7222a693b10e7759e43c8d"
+      },
+      {
+        "path": "assets/template/fonts/noto_sans_sc_regular.tres",
+        "type": "file",
+        "mode": "100644",
+        "object": "36df1b8d6e91fb9cda7a22dbf8c70a51dba086ee"
+      },
+      {
+        "path": "assets/template/fonts/runtime-cjk.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "2abefff57b45b0b85445c2f3c4887c036a5fd2e6"
+      },
+      {
+        "path": "assets/template/fonts/ui_bold.tres",
+        "type": "file",
+        "mode": "100644",
+        "object": "276057e44526e27cab52aed6196f2c15f5ddbb8d"
+      },
+      {
+        "path": "assets/template/fonts/ui_medium.tres",
+        "type": "file",
+        "mode": "100644",
+        "object": "aaa5ebe62d1eb679d5887c5e8b453c6915596ea6"
+      },
+      {
+        "path": "assets/template/fonts/ui_regular.tres",
+        "type": "file",
+        "mode": "100644",
+        "object": "48e9d901c5d82cd6dd6e4f0e8949b2d462f3d919"
+      },
+      {
+        "path": "assets/template/star_graveyard.webp",
+        "type": "managed",
+        "sha256": "sha256:f448356c85ab9fb59fb2edb8a939a28563e0a2c1e255372d8c474c85dccf03fa"
+      },
+      {
+        "path": "assets/template/star_graveyard.webp.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "cd03ba8b5862099da90f777d7144846730af9985"
+      },
+      {
+        "path": "assets/template/star_graveyard_mid.webp",
+        "type": "managed",
+        "sha256": "sha256:7ba46b9df1c9a1042f3fb3bea3691d24c0098dbb167fb1e690904fb8bb0b0c70"
+      },
+      {
+        "path": "assets/template/star_graveyard_mid.webp.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "e326726e3c6faaf6550136b39f436dda9264ee83"
+      },
+      {
+        "path": "assets/template/star_graveyard_near.webp",
+        "type": "managed",
+        "sha256": "sha256:681d2776cd436ad57a1876d3d864b28d816e8ef0bb34caadd18610734ea5dabc"
+      },
+      {
+        "path": "assets/template/star_graveyard_near.webp.import",
+        "type": "file",
+        "mode": "100644",
+        "object": "fdb90b34171678ad12b582a46d72203cb19ea30a"
+      },
+      {
+        "path": "autoload/i18n.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "b7e18ffd0aa89c449b9b149fd595e06db5c1fbe1"
+      },
+      {
+        "path": "autoload/i18n.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "7028336d2940e87a4a303edeb4dcf89a3c5e2c0a"
+      },
+      {
+        "path": "autoload/manus_font_theme.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "68fd326b4a5478a63d4c6fda9103591421f95f07"
+      },
+      {
+        "path": "autoload/manus_font_theme.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "b32467e575ec0c9b5feb8b28b3a17a54d1496b88"
+      },
+      {
+        "path": "autoload/tuning_store.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "2dc5bd51a9f1d722b69f2722545b5975162b823d"
+      },
+      {
+        "path": "autoload/tuning_store.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "19473698412b9fa3d27b41e3f11bcad19dc54076"
+      },
+      {
+        "path": "docs/game-multiplayer.md",
+        "type": "file",
+        "mode": "100644",
+        "object": "466c37dd207cee7dcea1ac8123a78d2f65b7baa8"
+      },
+      {
+        "path": "docs/provenance/fonts/manus-cc0-sans-cjk-sc/DESIGN.md",
+        "type": "file",
+        "mode": "100644",
+        "object": "2cc932edb7df95010834e8ba758a53a8dbfe989f"
+      },
+      {
+        "path": "docs/provenance/fonts/manus-cc0-sans-cjk-sc/LICENSE",
+        "type": "file",
+        "mode": "100644",
+        "object": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+      },
+      {
+        "path": "docs/provenance/fonts/manus-cc0-sans-cjk-sc/PROVENANCE.md",
+        "type": "file",
+        "mode": "100644",
+        "object": "6cca1a4801465607cfa66b796dcd210d1020437d"
+      },
+      {
+        "path": "docs/provenance/fonts/manus-cc0-sans-cjk-sc/README.md",
+        "type": "file",
+        "mode": "100644",
+        "object": "5adeedde5c75c14677c43de4bd6fcadb8f81fc63"
+      },
+      {
+        "path": "docs/provenance/fonts/manus-cc0-sans-cjk-sc/source/GlyphWiki-LICENSE.txt",
+        "type": "file",
+        "mode": "100644",
+        "object": "a3fc09e800f2afe13cba081be3cdd0c2b3ec1c5c"
+      },
+      {
+        "path": "docs/provenance/fonts/manus-cc0-ui-sans/DESIGN.md",
+        "type": "file",
+        "mode": "100644",
+        "object": "777d03b7bf50c866468ad007e6b84765119b6f85"
+      },
+      {
+        "path": "docs/provenance/fonts/manus-cc0-ui-sans/LICENSE",
+        "type": "file",
+        "mode": "100644",
+        "object": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+      },
+      {
+        "path": "docs/provenance/fonts/manus-cc0-ui-sans/README.md",
+        "type": "file",
+        "mode": "100644",
+        "object": "174a74cb1c84a955706817734449a5e7becd2a4b"
+      },
+      {
+        "path": "docs/provenance/fonts/replacement-fonts.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "ff99a8a2531147165b57112f2284401fe3b17831"
+      },
+      {
+        "path": "docs/provenance/historical-font-licenses/Orbitron-OFL.txt",
+        "type": "file",
+        "mode": "100644",
+        "object": "91ede459e18c22d3f2ba7c27d925b49cc945abe4"
+      },
+      {
+        "path": "docs/provenance/historical-font-licenses/SmileySans-OFL.txt",
+        "type": "file",
+        "mode": "100644",
+        "object": "d4511630b94994b2b3eb0c99cec1a11cac804004"
+      },
+      {
+        "path": "docs/provenance/historical-font-licenses/index.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "2e8fc34e56c321afdbfa4bfbf1b8cee6c9da0b7c"
+      },
+      {
+        "path": "export_presets.cfg",
+        "type": "file",
+        "mode": "100644",
+        "object": "fffb35ce15d7fb4af61f944f561ac0f2e3015e8a"
+      },
+      {
+        "path": "localization/en.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "37c58b8586431926e1386795724b9b4ce2b828bd"
+      },
+      {
+        "path": "localization/zh-CN.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "09cfaff864956aafd1a848ba27b1d5398bfbd534"
+      },
+      {
+        "path": "localization/zh-TW.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "6adcb17696c0575bc43babb78374ff61795d948f"
+      },
+      {
+        "path": "package.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "2c89611a8e581883aac9ae79a0a46edb8110d706"
+      },
+      {
+        "path": "project.godot",
+        "type": "file",
+        "mode": "100644",
+        "object": "a130622c4bbc42016c05f1fa79e7389ea8a7b8b8"
+      },
+      {
+        "path": "scenes/game.tscn",
+        "type": "file",
+        "mode": "100644",
+        "object": "467513bbe566be91f46a3f424df4ab51634ddfb6"
+      },
+      {
+        "path": "scenes/title_screen.tscn",
+        "type": "file",
+        "mode": "100644",
+        "object": "faafab69c6cf944481b65c1d9405c989601e327a"
+      },
+      {
+        "path": "scripts/check-exported-pack.mjs",
+        "type": "file",
+        "mode": "100644",
+        "object": "194f2158b71131da230e62c412c0c53dfde7b922"
+      },
+      {
+        "path": "scripts/check-game.mjs",
+        "type": "file",
+        "mode": "100644",
+        "object": "7c076ec6f6552f6f9ad1b9e288506f6ac726a11a"
+      },
+      {
+        "path": "scripts/check.mjs",
+        "type": "file",
+        "mode": "100644",
+        "object": "725a0e3e61b02dc79f7b88f24818e1c648574cef"
+      },
+      {
+        "path": "scripts/game.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "cb5985b64c2b7209b9781e32b01f21c9a550716e"
+      },
+      {
+        "path": "scripts/game.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "38fd45648e069a23f0263976f2494f8fc3930794"
+      },
+      {
+        "path": "scripts/godot-check.mjs",
+        "type": "file",
+        "mode": "100644",
+        "object": "3ce9ca96ee1525e463cb9e801bc18758547ce680"
+      },
+      {
+        "path": "scripts/holo_ui.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "924a439654fb0780055f71abc9cab95a2b5a7629"
+      },
+      {
+        "path": "scripts/holo_ui.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "27632f30bd5f446e14256966a60f4aca295edae0"
+      },
+      {
+        "path": "scripts/manus/browser_bgm_backend.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "5b11ca0a310976b075d441b47bb9f5bbf970a6af"
+      },
+      {
+        "path": "scripts/manus/browser_bgm_backend.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "c657463708f45288abd80f7d230870c92008680b"
+      },
+      {
+        "path": "scripts/manus/browser_bgm_player.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "4d23223998288ffdc9391dde1206b13dfe89b765"
+      },
+      {
+        "path": "scripts/manus/browser_bgm_player.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "fb219129802e11bf9c8bd6d6561e2206d8fda03d"
+      },
+      {
+        "path": "scripts/manus/game_fonts.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "524c08cd370a3282774603760c2769bef4d77755"
+      },
+      {
+        "path": "scripts/manus/game_fonts.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "2090a1e156d11b09745e7449a0d79754e7146290"
+      },
+      {
+        "path": "scripts/manus/open_source_licenses.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "f96b57b13634687de25c403cb5e9cf7fc6c7abc4"
+      },
+      {
+        "path": "scripts/manus/open_source_licenses.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "659e1adbc1e44dce85d38d88aee191c31f6f16da"
+      },
+      {
+        "path": "scripts/manus/preview/tuning_adapter.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "698b2c3198385c3c3bae8cffde597ae5e214535f"
+      },
+      {
+        "path": "scripts/manus/preview/tuning_adapter.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "f70611aeffd4c34611e6c6f53ede74e83add881e"
+      },
+      {
+        "path": "scripts/manus/preview/tuning_transport.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "845eedb5cfe41711f0f4b14f093159b45c825ecc"
+      },
+      {
+        "path": "scripts/manus/preview/tuning_transport.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "195ccb5efaf192a57781d0137de0c4a64a47bdcc"
+      },
+      {
+        "path": "scripts/manus/procedural_sfx.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "5bac89f3f21e5b2fe574b0896ad0f90f1792247a"
+      },
+      {
+        "path": "scripts/manus/procedural_sfx.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "538890b5141d784ac30d1e8adafb5fc4f427cf72"
+      },
+      {
+        "path": "scripts/manus/runtime-command.cjs",
+        "type": "file",
+        "mode": "100644",
+        "object": "39fd46daecc470eaf3731632a1969e0f382144ad"
+      },
+      {
+        "path": "scripts/title_screen.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "f56435a4646b776907c3b14d2aab13fb66808d16"
+      },
+      {
+        "path": "scripts/title_screen.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "05298809f9d813b3f001890eb459a8502a4e77e6"
+      },
+      {
+        "path": "scripts/tuning_defaults.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "9803c49939d51a4821277a702e0d7e6179c55ddf"
+      },
+      {
+        "path": "scripts/tuning_defaults.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "049c0eae45484a535e5fa50c6ba866472e9f2388"
+      },
+      {
+        "path": "template-provenance.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "12daf2183d83928fae014914cd03f5e24ea67924"
+      },
+      {
+        "path": "template.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "a8a1a9b1c219725970ad7219c7809d95a1d168ab"
+      },
+      {
+        "path": "test/debug_capture.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "5b080d98e9ec1b4c8d2a55fe2c8fbd5b73703d94"
+      },
+      {
+        "path": "test/debug_capture.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "35b6d1a30253cb9606bcad4dd0e2ebab14c723d1"
+      },
+      {
+        "path": "test/debug_capture.tscn",
+        "type": "file",
+        "mode": "100644",
+        "object": "3d81cc731b9d4b62a31fd859a329abbaa0899c6e"
+      },
+      {
+        "path": "test/english-copy.test.mjs",
+        "type": "file",
+        "mode": "100644",
+        "object": "539bd01fddf2d72ba50f8863ac537f22ab477342"
+      },
+      {
+        "path": "test/exported_pack_boot.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "655f01624fa16fc53b2886c098f0f7be135dfd45"
+      },
+      {
+        "path": "test/exported_pack_boot.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "423de233d0208db271b51efd9b6badea3ce13ba5"
+      },
+      {
+        "path": "test/localization.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "932851999f46d49ee2de2b4990e041fca54ac5de"
+      },
+      {
+        "path": "test/localization.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "2fb4e2dd50cbdfc6b1d811a40601a842447e9f8c"
+      },
+      {
+        "path": "test/localization_capture.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "b406671dbd331aeb5f5bd00b0f9a678137de6d96"
+      },
+      {
+        "path": "test/localization_capture.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "9bbe73cc009bcfd86615acedbe6fb858da92c767"
+      },
+      {
+        "path": "test/release_contract.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "59204adb16d26d9fdb52a368f8057a3c46b86c95"
+      },
+      {
+        "path": "test/release_contract.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "f09d0ad689747e4dd6e4f5816bc8b81c3622a4ca"
+      },
+      {
+        "path": "test/smoke.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "b51fa06e141cb3c75fc63c7fe9da91e49b32792b"
+      },
+      {
+        "path": "test/smoke.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "f14f2960d44dffd356a78aa921abe7a34e72ee87"
+      },
+      {
+        "path": "test/template_contract.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "6138f1d5d5853af07e826700bccaf208744586b8"
+      },
+      {
+        "path": "test/template_contract.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "b6ba56b630c0062f73f71053d544469ed6c6c94e"
+      },
+      {
+        "path": "test/tweak_controls.gd",
+        "type": "file",
+        "mode": "100644",
+        "object": "9cfbb375fb908633df797d8ada55535d8c5adcd8"
+      },
+      {
+        "path": "test/tweak_controls.gd.uid",
+        "type": "file",
+        "mode": "100644",
+        "object": "3f766e64d24158f0608cf21ad155e0fdb939c78d"
+      },
+      {
+        "path": "tools/build_cjk_font.py",
+        "type": "file",
+        "mode": "100644",
+        "object": "dd2a5a944c7de770b7efde8bc2e0010068dc9eda"
+      },
+      {
+        "path": "tools/game-runtime-font-codepoints.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "d58015f2c8148087b62a53d7893da2591ffa5cac"
+      },
+      {
+        "path": "tools/game-runtime-font.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "b592ef10ae9fc7cfc2e5a8b3836dbb1f580515ce"
+      },
+      {
+        "path": "tools/game-runtime-font.requirements.txt",
+        "type": "file",
+        "mode": "100644",
+        "object": "0810aab0e2ee9e8c03cc20d7e738a2b180ffa1ca"
+      },
+      {
+        "path": "tools/install_cjk_font.py",
+        "type": "file",
+        "mode": "100644",
+        "object": "28de478c5dd3ba4e09d7f3241957772cf4c3f1a3"
+      },
+      {
+        "path": "web/loader-cjk.json",
+        "type": "file",
+        "mode": "100644",
+        "object": "f85d44d9937996129fe4a1e56d99545b379f0449"
+      },
+      {
+        "path": "web/loading.html",
+        "type": "file",
+        "mode": "100644",
+        "object": "8e0a90d72347d5384b7bdb2c197ea49d23709be1"
+      },
+      {
+        "path": "文言文300詞目整理.md",
+        "type": "file",
+        "mode": "100644",
+        "object": "188ca65c241a377bcd15d8a5e81585579b0275ba"
+      }
+    ]
+  },
+  "build": {
+    "snapshotId": "sha256:84d2ba6b431de14932889e7cf970df5d37066afa779b69f54d9724b663601dc5",
+    "toolchain": {
+      "engineVersion": "4.7.2.stable.official.ed1daf0bf",
+      "engineDigest": "sha256:3fcb80f4fe794e3859360eb641d8c41d8ffe2c2e54ba1981e55a76851d5ed1f4",
+      "templates": {
+        "debug": "sha256:08962aefef811b603541d7951ac67ef00413aad2d978855183c28adee98f626a",
+        "release": "sha256:d3ee2f08cef0cf3cf6678a6355a92a8db48ccdd35cbd2e8bfd5f0e8a0b4032a0"
+      },
+      "runtimeDigest": "sha256:6f208a0f5fc6c8642ea243c46936c6dd638480eca36cc95293a614072547d1d9"
+    },
+    "profile": "release",
+    "export": {
+      "profile": "release",
+      "snapshotId": "sha256:84d2ba6b431de14932889e7cf970df5d37066afa779b69f54d9724b663601dc5",
+      "files": {
+        "THIRD_PARTY_NOTICES.txt": "sha256:20e5e1bb8c4d3ab31a3206542b71b892d15fbae0f898bb91f65759eaa2f0ddc5",
+        "index.apple-touch-icon.png": "sha256:97405fc9cc3f44b036dff010bde6029292d9384259a620db283a82e857005fb2",
+        "index.audio.position.worklet.js": "sha256:be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
+        "index.audio.worklet.js": "sha256:5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
+        "index.html": "sha256:1429e29644a1bbe6ce93d1d6b78aa6037072dd912beab459e4eb82656a5a886d",
+        "index.icon.png": "sha256:35201e33094afbf38c93f9d5c693ad0b468fa7bb45be3efc49bebc0fa33fa4f5",
+        "index.js": "sha256:cb28c2d8ffd8981888823f1b6d98cdec4e3e11adf209ad556c22878e6d51c63a",
+        "index.pck": "sha256:e46e69faa90b14707989d1e1c7e44d3ef77df89e2c1a907069017885274242d3",
+        "index.png": "sha256:3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+        "index.wasm": "sha256:fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0",
+        "open-source-licenses.html": "sha256:829c74d9d6691c6af5b573f3896f1af97ee3684d8ed84bfc52b520cae0bd5489"
+      },
+      "digest": "sha256:bc272b89e0da639a7b7c36c0d4bd226acae00cec34952d894a2a21309ae090fe"
+    }
+  },
+  "artifacts": {
+    "wasm": {
+      "path": "/manus-storage/public/game/sha256/fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0.wasm",
+      "sha256": "sha256:fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+    },
+    "pck": {
+      "path": "/manus-storage/public/game/sha256/e46e69faa90b14707989d1e1c7e44d3ef77df89e2c1a907069017885274242d3.pck",
+      "sha256": "sha256:e46e69faa90b14707989d1e1c7e44d3ef77df89e2c1a907069017885274242d3"
+    }
+  },
+  "files": {
+    "THIRD_PARTY_NOTICES.txt": "sha256:20e5e1bb8c4d3ab31a3206542b71b892d15fbae0f898bb91f65759eaa2f0ddc5",
+    "game-sharing.json": "sha256:a15879e7a25a31ca709dde16148ca515f9e783e830c77d4d771aeea7bcdaeb69",
+    "index.apple-touch-icon.png": "sha256:97405fc9cc3f44b036dff010bde6029292d9384259a620db283a82e857005fb2",
+    "index.audio.position.worklet.js": "sha256:be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8",
+    "index.audio.worklet.js": "sha256:5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
+    "index.html": "sha256:d9d38385832ba0d420cc91e25789cfad66e823e409d72b7b23b6efd9d220bfa2",
+    "index.icon.png": "sha256:35201e33094afbf38c93f9d5c693ad0b468fa7bb45be3efc49bebc0fa33fa4f5",
+    "index.js": "sha256:cb28c2d8ffd8981888823f1b6d98cdec4e3e11adf209ad556c22878e6d51c63a",
+    "index.png": "sha256:3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+    "open-source-licenses.html": "sha256:829c74d9d6691c6af5b573f3896f1af97ee3684d8ed84bfc52b520cae0bd5489",
+    "share/00f3b5df04c67d2d9ce7a805932e01d6306674942fb9faa985fb4b0985127fa9.png": "sha256:00f3b5df04c67d2d9ce7a805932e01d6306674942fb9faa985fb4b0985127fa9",
+    "share/be53e92769116c60debe8305e577d4325e0f1d054efe4fe3179ce3cc74271d46.png": "sha256:be53e92769116c60debe8305e577d4325e0f1d054efe4fe3179ce3cc74271d46"
+  }
+}

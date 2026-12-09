@@ -19,6 +19,20 @@ func _run() -> void:
 	await process_frame
 	assert(game.player_hp == 5)
 	assert(game.phase == 0)
+	assert(game.question_bank.size() == 300)
+	assert(game.answer_options.size() == 4)
+	var category_counts := {"高頻字": 0, "通假字": 0, "古今異義": 0}
+	for entry in game.question_bank:
+		category_counts[entry.category] += 1
+		assert(not game._question_answer(entry).is_empty())
+	assert(category_counts == {"高頻字": 100, "通假字": 100, "古今異義": 100})
+	for category in ["高頻字", "通假字", "古今異義"]:
+		for entry in game.question_bank:
+			if entry.category == category:
+				if category == "古今異義": assert(game._question_answer(entry) == entry.ancient_meaning)
+				elif category == "通假字": assert(game._question_answer(entry) == entry.meaning)
+				else: assert(game._question_answer(entry).length() > 0)
+				break
 	assert(game.SEGMENT_DURATIONS == [24.0, 26.0, 28.0])
 	assert(game.WAVES_PER_SEGMENT == 5)
 	assert(absf(game.player_sprite.scale.x - 0.215) < 0.001)
@@ -51,6 +65,13 @@ func _run() -> void:
 	game.fire_timer = 0.0
 	game._update_player(0.016)
 	assert(game.bullets.size() == 2)
+	var answer_index: int = game.answer_options.find(game._question_answer(game.current_question))
+	var score_before_answer: int = game.score
+	game._answer_question(answer_index)
+	assert(game.correct_answers == 1)
+	assert(game.score > score_before_answer)
+	assert(game.bullets.size() == 3 and int(game.bullets[-1].damage) == 18)
+	game.question_feedback_timer = 0.0
 	game.enemy_bullets.append({"pos": game.player_pos + Vector2(14, 0), "vel": Vector2.ZERO, "life": 1.0, "size": 7.0})
 	game._check_enemy_bullets()
 	assert(game.player_hp == 5)
@@ -128,7 +149,8 @@ func _run() -> void:
 	game._spawn_bone(game.player_pos)
 	game._update_pickups(0.016)
 	assert(game.weapon_level == level_before_overflow)
-	# Locale-independent: the first-launch language follows the machine/browser.
+	# Locale is deliberately pinned to Traditional Chinese.
+	assert(root.get_node("I18n").get_locale() == "zh-TW")
 	assert(game.dialogue == root.get_node("I18n").t("dialogue.bone_energy"))
 	game._spawn_bone(Vector2(700, 200))
 	game._update_pickups(100.0)

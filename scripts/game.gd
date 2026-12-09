@@ -2,15 +2,15 @@ extends Node2D
 
 const BrowserBgmPlayer = preload("res://scripts/manus/browser_bgm_player.gd")
 
-const BG_FAR = preload("res://assets/template/star_graveyard.webp")
-const BG_MID = preload("res://assets/template/star_graveyard_mid.webp")
-const BG_NEAR = preload("res://assets/template/star_graveyard_near.webp")
-const DOG_SHIP = preload("res://assets/template/dog_ship.webp")
-const AI_DRONE = preload("res://assets/template/ai_drone.webp")
-const AI_BOSS = preload("res://assets/template/ai_mothership.webp")
-const ELITE_BARRAGE = preload("res://assets/template/elite_boss_barrage.webp")
-const ELITE_LASER = preload("res://assets/template/elite_boss_laser.webp")
-const ELITE_GEOMETRY = preload("res://assets/template/elite_boss_geometry.webp")
+const BG_FAR = preload("res://assets/game/runtime_ink_sea.png")
+const BG_MID = preload("res://assets/game/runtime_ink_sea.png")
+const BG_NEAR = preload("res://assets/game/runtime_ink_sea.png")
+const DOG_SHIP = preload("res://assets/game/runtime_scholar.png")
+const AI_DRONE = preload("res://assets/game/runtime_enemy.png")
+const AI_BOSS = preload("res://assets/game/runtime_boss.png")
+const ELITE_BARRAGE = preload("res://assets/game/runtime_boss.png")
+const ELITE_LASER = preload("res://assets/game/runtime_boss.png")
+const ELITE_GEOMETRY = preload("res://assets/game/runtime_boss.png")
 const UI_FONT = preload("res://assets/template/fonts/ui_regular.tres")
 const MEDIUM_FONT = preload("res://assets/template/fonts/ui_medium.tres")
 const BOLD_FONT = preload("res://assets/template/fonts/ui_bold.tres")
@@ -106,6 +106,18 @@ var dialogue: String:
 	get:
 		return I18n.t(dialogue_key, dialogue_values) if not dialogue_key.is_empty() else ""
 var dialogue_timer := 0.0
+var question_bank: Array = []
+var question_order: Array = []
+var current_question: Dictionary = {}
+var answer_options: Array[String] = []
+var question_cursor := 0
+var question_number := 0
+var question_timer := 12.0
+var question_feedback_timer := 0.0
+var question_feedback := ""
+var question_was_correct := false
+var correct_answers := 0
+var wrong_answers := 0
 var bullets: Array = []
 var enemy_bullets: Array = []
 var enemies: Array = []
@@ -183,6 +195,7 @@ func _ready() -> void:
 	I18n.locale_changed.connect(func(_locale: String): queue_redraw())
 	rng.seed = 817263
 	_load_score()
+	_load_question_bank()
 	_best_at_start = best_score
 	TuningStore.begin_run()
 	TuningStore.value_changed.connect(_on_tuning_changed)
@@ -975,6 +988,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		_prefer_touch = false
 		touch_seen = false
 	if (event is InputEventScreenTouch or event is InputEventMouseButton) and event.pressed:
+		if phase in [Phase.PLAYING, Phase.BOSS] and _answer_at(event.position):
+			return
 		if _pause_rect().has_point(event.position):
 			_toggle_pause()
 			return
@@ -1004,6 +1019,9 @@ func _unhandled_input(event: InputEvent) -> void:
 		if not (event is InputEventKey and event.pressed and not event.echo and event.keycode in [KEY_ESCAPE, KEY_M]):
 			return
 	if event is InputEventKey and event.pressed and not event.echo:
+		if event.keycode in [KEY_1, KEY_2, KEY_3, KEY_4] and phase in [Phase.PLAYING, Phase.BOSS]:
+			_answer_question(int(event.keycode) - KEY_1)
+			return
 		if event.keycode == KEY_M and phase in [Phase.PAUSED, Phase.VICTORY, Phase.DEFEAT]:
 			get_tree().change_scene_to_file("res://scenes/title_screen.tscn")
 		elif event.keycode == KEY_K:
@@ -1596,3 +1614,146 @@ func _split_value(key: String, token: String) -> PackedStringArray:
 
 func _on_tuning_changed(_id: String) -> void:
 	_apply_audio_tuning()
+
+func _load_question_bank() -> void:
+	var file := FileAccess.open("res://assets/data/terms.json", FileAccess.READ)
+	if file == null:
+		push_error("無法開啟文言詞目題庫。")
+		return
+	var parsed: Variant = JSON.parse_string(file.get_as_text())
+	if not parsed is Dictionary or not parsed.get("items", []) is Array:
+		push_error("文言詞目題庫格式錯誤。")
+		return
+	question_bank = parsed.get("items", [])
+	if question_bank.size() != 300:
+		push_warning("題庫詞目數不是 300：%d" % question_bank.size())
+	question_order = question_bank.duplicate()
+	question_order.shuffle()
+	_next_question()
+
+func _question_answer(entry: Dictionary) -> String:
+	if entry.get("category", "") == "古今異義":
+		return str(entry.get("ancient_meaning", ""))
+	if entry.get("category", "") == "通假字":
+		return str(entry.get("meaning", ""))
+	var example := str(entry.get("example", ""))
+	var colon := example.rfind("：")
+	if colon >= 0 and colon + 1 < example.length():
+		return example.substr(colon + 1).strip_edges()
+	return str(entry.get("meaning", ""))
+
+func _next_question() -> void:
+	if question_order.is_empty():
+		return
+	if question_cursor >= question_order.size():
+		question_cursor = 0
+		question_order.shuffle()
+	current_question = question_order[question_cursor]
+	question_cursor += 1
+	question_number = question_cursor
+	var correct := _question_answer(current_question)
+	var choices: Array[String] = []
+	var candidates: Array[String] = []
+	for entry in question_bank:
+		if entry.get("category", "") != current_question.get("category", ""):
+			continue
+		var answer := _question_answer(entry)
+		if not answer.is_empty() and answer != correct and not candidates.has(answer):
+			candidates.append(answer)
+	candidates.shuffle()
+	for i in range(mini(3, candidates.size())):
+		choices.append(candidates[i])
+	choices.append(correct)
+	choices.shuffle()
+	answer_options = choices
+	question_timer = 12.0
+	question_feedback_timer = 0.0
+	question_feedback = ""
+
+func _update_questions(dt: float) -> void:
+	if current_question.is_empty():
+		return
+	if question_feedback_timer > 0.0:
+		question_feedback_timer = maxf(0.0, question_feedback_timer - dt)
+		if question_feedback_timer <= 0.0:
+			_next_question()
+		return
+	question_timer -= dt
+	if question_timer <= 0.0:
+		_answer_question(-1)
+
+func _answer_question(index: int) -> void:
+	if question_feedback_timer > 0.0 or current_question.is_empty():
+		return
+	var correct := _question_answer(current_question)
+	var accepted := index >= 0 and index < answer_options.size() and answer_options[index] == correct
+	question_was_correct = accepted
+	question_feedback_timer = 1.6
+	if accepted:
+		correct_answers += 1
+		combo += 1
+		combo_timer = 3.0
+		score += 250 + mini(combo, 8) * 50
+		energy = minf(100.0, energy + 7.0)
+		question_feedback = "答對！%s" % _explanation_text()
+		bullets.append({"pos": player_pos + Vector2(42, 0), "vel": Vector2(1040, 0), "life": 1.8, "damage": 18, "maxed": true, "wing": 0})
+		_play_shoot_sfx()
+	else:
+		wrong_answers += 1
+		combo = 0
+		score = maxi(0, score - 25)
+		question_feedback = ("超時！" if index < 0 else "答錯！") + " 正解：%s" % correct
+		if current_question.get("category", "") == "古今異義":
+			question_feedback += "；今義：%s" % str(current_question.get("modern_meaning", ""))
+		elif current_question.get("category", "") == "通假字":
+			question_feedback += "；通「%s」" % str(current_question.get("original", ""))
+		else:
+			question_feedback += "；%s" % str(current_question.get("meaning", ""))
+		if index >= 0:
+			var origin := Vector2(1030, player_pos.y)
+			_enemy_aimed_shot(origin, 220.0)
+
+func _explanation_text() -> String:
+	if current_question.get("category", "") == "古今異義":
+		return "古義：%s；今義：%s" % [str(current_question.get("ancient_meaning", "")), str(current_question.get("modern_meaning", ""))]
+	if current_question.get("category", "") == "通假字":
+		return "通「%s」；%s" % [str(current_question.get("original", "")), str(current_question.get("meaning", ""))]
+	return str(current_question.get("meaning", ""))
+
+func _answer_at(pos: Vector2) -> bool:
+	for i in range(answer_options.size()):
+		if Rect2(330 + i * 226, 610, 216, 58).has_point(pos):
+			_answer_question(i)
+			return true
+	return false
+
+func _draw_question_panel() -> void:
+	if current_question.is_empty() or phase not in [Phase.PLAYING, Phase.BOSS]:
+		return
+	var panel := Rect2(314, 486, 934, 206)
+	HoloUI.panel(self, panel, HoloUI.AMBER, 0.96, 10.0, false, 0.0)
+	var category := str(current_question.get("category", ""))
+	var label := category
+	if category == "高頻字": label = "高頻字"
+	elif category == "通假字": label = "通假字"
+	else: label = "古今異義"
+	_text(label + "　詞目：" + str(current_question.get("term", "")), Vector2(338, 514), 15, HoloUI.AMBER, BOLD_FONT)
+	var prompt := "請選出「%s」在此處的意思" % str(current_question.get("term", ""))
+	if category == "古今異義": prompt = "「%s」在古文中的意思是？" % str(current_question.get("term", ""))
+	elif category == "通假字": prompt = "「%s」通「%s」，此處意思是？" % [str(current_question.get("borrowed", "")), str(current_question.get("original", ""))]
+	_text(prompt, Vector2(338, 542), 16, Color("#f3e7c8"), MEDIUM_FONT)
+	var clue := str(current_question.get("example", "")) if category != "古今異義" else ("古義：" + str(current_question.get("ancient_meaning", "")))
+	if clue.length() > 62: clue = clue.substr(0, 61) + "…"
+	_text(clue, Vector2(338, 566), 12, Color("#b9c9c4"), UI_FONT)
+	for i in range(answer_options.size()):
+		var rect := Rect2(330 + i * 226, 610, 216, 58)
+		var selected := question_feedback_timer > 0.0 and answer_options[i] == _question_answer(current_question)
+		var tint := HoloUI.CYAN if selected and question_was_correct else (HoloUI.RED if selected and question_feedback_timer > 0.0 else HoloUI.AMBER)
+		HoloUI.panel(self, rect, tint, 0.96, 7.0, false, 0.0)
+		_text("%d　%s" % [i + 1, answer_options[i]], Vector2(rect.position.x + 10, rect.position.y + 36), 12, Color("#f2ead8"), UI_FONT)
+	if question_feedback_timer > 0.0:
+		var msg := question_feedback
+		if msg.length() > 76: msg = msg.substr(0, 74) + "…"
+		_text(msg, Vector2(338, 596), 12, HoloUI.CYAN if question_was_correct else HoloUI.RED, MEDIUM_FONT)
+	else:
+		_text("倒數 %02d 秒　·　按 1–4 或點選答案" % ceili(question_timer), Vector2(920, 514), 11, Color("#c6d3cf"), UI_FONT)

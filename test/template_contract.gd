@@ -24,8 +24,10 @@ func _run() -> void:
 	if font:
 		_check(font.get_font_name().begins_with("Exo 2"), "Exo 2 primary")
 		_check(font.base_font is FontFile and not font.base_font.allow_system_fallback, "no primary system fallback")
-		var cjk := font.fallbacks[0] as FontVariation if font.fallbacks.size() == 1 else null
-		_check(cjk != null and cjk.base_font is FontFile and cjk.base_font.get_font_name().begins_with("Noto Sans SC") and not cjk.base_font.allow_system_fallback, "bundled Noto Sans SC fallback without system fallback")
+		var tc := font.fallbacks[0] as FontVariation if font.fallbacks.size() == 2 else null
+		var cjk := font.fallbacks[1] as FontVariation if font.fallbacks.size() == 2 else null
+		_check(tc != null and tc.base_font is FontFile and tc.base_font.get_font_name().begins_with("Noto Sans TC") and not tc.base_font.allow_system_fallback, "bundled Noto Sans TC fallback first")
+		_check(cjk != null and cjk.base_font is FontFile and cjk.base_font.get_font_name().begins_with("Noto Sans SC") and not cjk.base_font.allow_system_fallback, "bundled Noto Sans SC fallback second")
 		for char in "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz !%+-/.:,()":
 			_check(font.has_char(char.unicode_at(0)), "English glyph: " + char)
 		for char in "↑↓←→×·":

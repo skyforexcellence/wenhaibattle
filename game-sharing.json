@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "title": "文海破陣",
+  "description": "辨析三百個文言詞目、答題化刃、躲避錯義彈幕，逐卷迎戰墨海首領。",
+  "defaultCaptions": {
+    "x": "《文海破陣》以答為劍，破除三百詞目迷陣。",
+    "facebook": "以答為劍，破義迷陣——來《文海破陣》挑戰三百個文言詞目！",
+    "reddit": "我做了《文海破陣》：一款把文言詞義四選一和彈幕躲避結合起來的瀏覽器遊戲。",
+    "discord": "一起來玩《文海破陣》！三百個文言詞目，答對化刃，躲避錯義彈幕。"
+  },
+  "assets": {
+    "og": "assets/share/og.png",
+    "favicon": "assets/share/favicon_128.png"
+  }
+}

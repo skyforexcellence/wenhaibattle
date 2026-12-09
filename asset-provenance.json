@@ -1,6 +1,86 @@
 {
   "assets": {
-    "assets/template/ai_drone.webp": {
+    "assets/fonts/NotoSansTC-VF.subset.ttf": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "assets/fonts/noto_sans_tc_bold.tres",
+        "assets/fonts/noto_sans_tc_medium.tres",
+        "assets/fonts/noto_sans_tc_regular.tres"
+      ],
+      "regions": [],
+      "sha256": "sha256:b41a36b4416ee15cb97e5f124162f5b01c53043966f9145b256da3364ef29de3",
+      "shipped": true,
+      "size": 871048,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "assets/fonts/noto_sans_tc_bold.tres",
+        "assets/fonts/noto_sans_tc_medium.tres",
+        "assets/fonts/noto_sans_tc_regular.tres"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/game/boss.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:d0cb1991f7e09403a8a4b37d4acf6cf1b6e8f0878cce9f54035d549c2404a5eb",
+      "shipped": true,
+      "size": 5555667,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/enemy.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:763a49a9b8899a2c6e2cb917167d84319e84224c25f903718b460d647a96b94c",
+      "shipped": true,
+      "size": 4301851,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/ink_sea.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:1bb2d8c093d4fc4084d7772b2b781793f5e0e73d1db8140cbec7bc3b179f0fb9",
+      "shipped": true,
+      "size": 4615213,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/runtime_boss.png": {
       "declaredUseEvidence": [],
       "generator": {},
       "inputs": [],
@@ -10,16 +90,186 @@
         "scripts/game.gd"
       ],
       "regions": [],
-      "sha256": "sha256:9670e95c1344c4eea1d82f943ea2ac30805d07158efe06d655bf0d17ec56e3fb",
-      "shipped": null,
-      "size": 16626,
+      "sha256": "sha256:507399fddbe55b4a7ec7f9b047ecaf84e7f86823c8c169e4826b3807398bbc41",
+      "shipped": true,
+      "size": 1089006,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
       "useEvidence": [
         "scripts/game.gd"
       ],
       "used": true,
+      "usedBy": []
+    },
+    "assets/game/runtime_enemy.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "scripts/game.gd"
+      ],
+      "regions": [],
+      "sha256": "sha256:1443807bf3241d255048aec0305293bb6e41ff826a8dcf094b31676045b7b619",
+      "shipped": true,
+      "size": 541366,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "scripts/game.gd"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/game/runtime_ink_sea.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "scripts/game.gd",
+        "scripts/title_screen.gd"
+      ],
+      "regions": [],
+      "sha256": "sha256:b97a85cad08115efeaa89df5936259f0378bc0040fc5a9adb6316f5e22a927f9",
+      "shipped": true,
+      "size": 1814819,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "scripts/game.gd",
+        "scripts/title_screen.gd"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/game/runtime_scholar.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "scripts/game.gd",
+        "scripts/title_screen.gd"
+      ],
+      "regions": [],
+      "sha256": "sha256:c4d74393848fb20a130fbcee30514a1979c3d5ed32b89c0c475c672a7703b627",
+      "shipped": true,
+      "size": 481109,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "scripts/game.gd",
+        "scripts/title_screen.gd"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/game/scholar.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:27c7c65dc3ba2bc6a9ce5554ebc07ebf2a6134937c9269496733dfe63fe1d7f5",
+      "shipped": true,
+      "size": 3691372,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/share/favicon.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:c116af216b41aa30f927f2046bd101a7777a42a7deb340200fbccfff3aacb2c1",
+      "shipped": true,
+      "size": 4161355,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/share/favicon_128.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "game-sharing.json",
+        "project.godot"
+      ],
+      "regions": [],
+      "sha256": "sha256:00f3b5df04c67d2d9ce7a805932e01d6306674942fb9faa985fb4b0985127fa9",
+      "shipped": true,
+      "size": 21761,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "game-sharing.json",
+        "project.godot"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/share/og.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "game-sharing.json"
+      ],
+      "regions": [],
+      "sha256": "sha256:be53e92769116c60debe8305e577d4325e0f1d054efe4fe3179ce3cc74271d46",
+      "shipped": true,
+      "size": 7625077,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "game-sharing.json"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/template/ai_drone.webp": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:9670e95c1344c4eea1d82f943ea2ac30805d07158efe06d655bf0d17ec56e3fb",
+      "shipped": true,
+      "size": 16626,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
       "usedBy": []
     },
     "assets/template/ai_mothership.webp": {
@@ -28,20 +278,16 @@
       "inputs": [],
       "license": {},
       "origin": "unknown",
-      "referenceEvidence": [
-        "scripts/game.gd"
-      ],
+      "referenceEvidence": [],
       "regions": [],
       "sha256": "sha256:670f31e7f3b931a833e15a94a62868b4ceb5b64389e204add69352f56546321f",
-      "shipped": null,
+      "shipped": true,
       "size": 80710,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
-      "useEvidence": [
-        "scripts/game.gd"
-      ],
-      "used": true,
+      "useEvidence": [],
+      "used": false,
       "usedBy": []
     },
     "assets/template/audio/explosion.ogg": {
@@ -55,10 +301,10 @@
       ],
       "regions": [],
       "sha256": "sha256:ab256dfd22b760c1ccc9f58ecdb06749a2a5b19a42d8f1733539e5850a200975",
-      "shipped": null,
+      "shipped": true,
       "size": 9612,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
       "useEvidence": [
         "scripts/game.gd"
@@ -77,10 +323,10 @@
       ],
       "regions": [],
       "sha256": "sha256:50650c1555ddf26705b9133eda2829a316d4298bcdc39aa3fd282d4aa3468712",
-      "shipped": null,
+      "shipped": true,
       "size": 5643,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
       "useEvidence": [
         "scripts/game.gd"
@@ -99,10 +345,10 @@
       ],
       "regions": [],
       "sha256": "sha256:e3885aefde5f03636e557a0b724d75eb5ae0d63351cac7a1f95426a33ef7940c",
-      "shipped": null,
+      "shipped": true,
       "size": 4366,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
       "useEvidence": [
         "scripts/game.gd"
@@ -121,10 +367,10 @@
       ],
       "regions": [],
       "sha256": "sha256:5b47f61f2606e87ff310168df75ad466ab2f12fc27521b54a2ab980c4e6dfd07",
-      "shipped": null,
+      "shipped": true,
       "size": 955207,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
       "useEvidence": [
         "scripts/game.gd"
@@ -138,22 +384,16 @@
       "inputs": [],
       "license": {},
       "origin": "unknown",
-      "referenceEvidence": [
-        "scripts/game.gd",
-        "scripts/title_screen.gd"
-      ],
+      "referenceEvidence": [],
       "regions": [],
       "sha256": "sha256:566fb270ab3f8681b18de157ec9a0ca7e7d066c3451d12bb2678de96b0577b27",
-      "shipped": null,
+      "shipped": true,
       "size": 30286,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
-      "useEvidence": [
-        "scripts/game.gd",
-        "scripts/title_screen.gd"
-      ],
-      "used": true,
+      "useEvidence": [],
+      "used": false,
       "usedBy": []
     },
     "assets/template/elite_boss_barrage.webp": {
@@ -162,20 +402,16 @@
       "inputs": [],
       "license": {},
       "origin": "unknown",
-      "referenceEvidence": [
-        "scripts/game.gd"
-      ],
+      "referenceEvidence": [],
       "regions": [],
       "sha256": "sha256:7e1e4a6e27f8b4a18932857e806c12ffb7127869b844bb72fcdc4114ad177e86",
-      "shipped": null,
+      "shipped": true,
       "size": 67744,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
-      "useEvidence": [
-        "scripts/game.gd"
-      ],
-      "used": true,
+      "useEvidence": [],
+      "used": false,
       "usedBy": []
     },
     "assets/template/elite_boss_geometry.webp": {
@@ -184,20 +420,16 @@
       "inputs": [],
       "license": {},
       "origin": "unknown",
-      "referenceEvidence": [
-        "scripts/game.gd"
-      ],
+      "referenceEvidence": [],
       "regions": [],
       "sha256": "sha256:d306d7625d86b99805218c307d2d5df409ddd8bb1293075799b1832f290724f6",
-      "shipped": null,
+      "shipped": true,
       "size": 74986,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
-      "useEvidence": [
-        "scripts/game.gd"
-      ],
-      "used": true,
+      "useEvidence": [],
+      "used": false,
       "usedBy": []
     },
     "assets/template/elite_boss_laser.webp": {
@@ -206,20 +438,16 @@
       "inputs": [],
       "license": {},
       "origin": "unknown",
-      "referenceEvidence": [
-        "scripts/game.gd"
-      ],
+      "referenceEvidence": [],
       "regions": [],
       "sha256": "sha256:dcb226f78cacbe20eb9d8f5159d65ef3eedfc1597a7a84fdd2f273602e335174",
-      "shipped": null,
+      "shipped": true,
       "size": 51650,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
-      "useEvidence": [
-        "scripts/game.gd"
-      ],
-      "used": true,
+      "useEvidence": [],
+      "used": false,
       "usedBy": []
     },
     "assets/template/fonts/Exo2-VF.subset.woff2": {
@@ -235,10 +463,10 @@
       ],
       "regions": [],
       "sha256": "sha256:7dd9d9a08bca3097f107c089b8b1f12ed1e99330a04243220f8d187da9f491ed",
-      "shipped": null,
+      "shipped": true,
       "size": 55012,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
       "useEvidence": [
         "assets/template/fonts/ui_bold.tres",
@@ -277,13 +505,13 @@
       ],
       "regions": [],
       "sha256": "sha256:48c1f3452238f29eb1fe4b8bddfe8fd4045045a5c26657307b8862993488148e",
-      "shipped": null,
+      "shipped": true,
       "size": 10308,
       "source": {
         "memberPath": "fonts/ManusCC0-Bold.woff2",
         "name": "ManusCC0-Bold"
       },
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
       "useEvidence": [
         "assets/template/fonts/display/display_bold.tres",
@@ -321,13 +549,13 @@
       ],
       "regions": [],
       "sha256": "sha256:1f36038ab04123370c72fda640a309e374b58cc3121c493f129e38a53a4225f0",
-      "shipped": null,
+      "shipped": true,
       "size": 951448,
       "source": {
         "memberPath": "fonts/ManusCC0SansCJKSC-Bold.woff2",
         "name": "ManusCC0SansCJKSC-Bold"
       },
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
       "useEvidence": [
         "assets/template/fonts/display/display_bold.tres",
@@ -352,7 +580,7 @@
       ],
       "regions": [],
       "sha256": "sha256:38f4c5f927f746b3dfa4c3a5d7edf0b7a3e828e27438418fa54f9e1565289412",
-      "shipped": null,
+      "shipped": true,
       "size": 1869368,
       "source": {
         "name": "NotoSansSC-VF.subset.woff2"
@@ -373,22 +601,16 @@
       "inputs": [],
       "license": {},
       "origin": "unknown",
-      "referenceEvidence": [
-        "scripts/game.gd",
-        "scripts/title_screen.gd"
-      ],
+      "referenceEvidence": [],
       "regions": [],
       "sha256": "sha256:f448356c85ab9fb59fb2edb8a939a28563e0a2c1e255372d8c474c85dccf03fa",
-      "shipped": null,
+      "shipped": true,
       "size": 52268,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
-      "useEvidence": [
-        "scripts/game.gd",
-        "scripts/title_screen.gd"
-      ],
-      "used": true,
+      "useEvidence": [],
+      "used": false,
       "usedBy": []
     },
     "assets/template/star_graveyard_mid.webp": {
@@ -397,20 +619,16 @@
       "inputs": [],
       "license": {},
       "origin": "unknown",
-      "referenceEvidence": [
-        "scripts/game.gd"
-      ],
+      "referenceEvidence": [],
       "regions": [],
       "sha256": "sha256:7ba46b9df1c9a1042f3fb3bea3691d24c0098dbb167fb1e690904fb8bb0b0c70",
-      "shipped": null,
+      "shipped": true,
       "size": 211018,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
-      "useEvidence": [
-        "scripts/game.gd"
-      ],
-      "used": true,
+      "useEvidence": [],
+      "used": false,
       "usedBy": []
     },
     "assets/template/star_graveyard_near.webp": {
@@ -419,97 +637,144 @@
       "inputs": [],
       "license": {},
       "origin": "unknown",
-      "referenceEvidence": [
-        "scripts/game.gd"
-      ],
+      "referenceEvidence": [],
       "regions": [],
       "sha256": "sha256:681d2776cd436ad57a1876d3d864b28d816e8ef0bb34caadd18610734ea5dabc",
-      "shipped": null,
+      "shipped": true,
       "size": 156040,
       "source": {},
-      "status": "awaiting-restoration",
+      "status": "present",
       "transformations": [],
-      "useEvidence": [
-        "scripts/game.gd"
-      ],
-      "used": true,
+      "useEvidence": [],
+      "used": false,
       "usedBy": []
     }
   },
   "discoveries": {},
   "downloads": {},
+  "export": {
+    "coverage": "verified",
+    "hostMedia": [
+      {
+        "contentMatches": [],
+        "path": "index.apple-touch-icon.png",
+        "sha256": "sha256:97405fc9cc3f44b036dff010bde6029292d9384259a620db283a82e857005fb2",
+        "size": 41254,
+        "sourcePaths": []
+      },
+      {
+        "contentMatches": [],
+        "path": "index.icon.png",
+        "sha256": "sha256:35201e33094afbf38c93f9d5c693ad0b468fa7bb45be3efc49bebc0fa33fa4f5",
+        "size": 23406,
+        "sourcePaths": []
+      },
+      {
+        "contentMatches": [],
+        "path": "index.png",
+        "sha256": "sha256:3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+        "size": 21443,
+        "sourcePaths": []
+      },
+      {
+        "contentMatches": [],
+        "path": "share/00f3b5df04c67d2d9ce7a805932e01d6306674942fb9faa985fb4b0985127fa9.png",
+        "sha256": "sha256:00f3b5df04c67d2d9ce7a805932e01d6306674942fb9faa985fb4b0985127fa9",
+        "size": 21761,
+        "sourcePaths": [
+          "assets/share/favicon_128.png"
+        ]
+      },
+      {
+        "contentMatches": [],
+        "path": "share/be53e92769116c60debe8305e577d4325e0f1d054efe4fe3179ce3cc74271d46.png",
+        "sha256": "sha256:be53e92769116c60debe8305e577d4325e0f1d054efe4fe3179ce3cc74271d46",
+        "size": 7625077,
+        "sourcePaths": [
+          "assets/share/og.png"
+        ]
+      }
+    ],
+    "pckSha256": "sha256:e46e69faa90b14707989d1e1c7e44d3ef77df89e2c1a907069017885274242d3",
+    "profile": "release",
+    "sourceFingerprint": "sha256:1e7ddbc4aa71b9a0f27e053ccae1cf0d9577cd4bb5117b863a5575239a28da0b"
+  },
   "procedures": {},
   "summary": {
     "ancestry": {
       "ai": {
         "retained": 0,
-        "shipped": null,
+        "shipped": 0,
         "used": 0
       },
       "catalog": {
         "retained": 0,
-        "shipped": null,
+        "shipped": 0,
         "used": 0
       },
       "procedural": {
         "retained": 0,
-        "shipped": null,
+        "shipped": 0,
         "used": 0
       }
     },
     "derivatives": {
       "retained": 0,
-      "shipped": null,
+      "shipped": 0,
       "used": 0
     },
-    "exportedHostMedia": null,
+    "exportedHostMedia": {
+      "paths": 5,
+      "uniqueHashes": 5,
+      "unmatchedSourcePaths": 3
+    },
     "files": {
       "downloaded": 0,
-      "retained": 17,
-      "shipped": null,
-      "used": 17
+      "retained": 29,
+      "shipped": 29,
+      "used": 15
     },
     "origins": {
       "ai": {
         "retained": 0,
-        "shipped": null,
+        "shipped": 0,
         "used": 0
       },
       "catalog": {
         "retained": 0,
-        "shipped": null,
+        "shipped": 0,
         "used": 0
       },
       "derivative": {
         "retained": 0,
-        "shipped": null,
+        "shipped": 0,
         "used": 0
       },
       "external": {
         "retained": 2,
-        "shipped": null,
+        "shipped": 2,
         "used": 2
       },
       "procedural": {
         "retained": 0,
-        "shipped": null,
+        "shipped": 0,
         "used": 0
       },
       "template": {
         "retained": 1,
-        "shipped": null,
+        "shipped": 1,
         "used": 1
       },
       "unknown": {
-        "retained": 14,
-        "shipped": null,
-        "used": 14
+        "retained": 26,
+        "shipped": 26,
+        "used": 12
       }
     },
     "packs": {
       "discovered": 0,
       "downloaded": 0,
-      "shipped": null,
+      "shipped": 0,
       "used": 0
     },
     "proceduralSystems": {
@@ -518,9 +783,148 @@
     },
     "spriteRegions": {
       "retained": 0,
-      "shipped": null,
+      "shipped": 0,
       "used": 0
+    },
+    "visualCoverage": {
+      "approvedRevision": 4,
+      "blueprintId": "gbp_92cb958a3dbb27de23f5aac7",
+      "committedRoles": 8,
+      "expectedDigest": "9200ca148c2616195b6775e1dd26c733c7182405f56329283fbdf26c8bdacdb5",
+      "fulfilledRoles": 0,
+      "roles": [
+        {
+          "id": "scholar-player",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "stage-enemies",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "stage-bosses",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "hostile-projectiles",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "answer-attacks",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "upgrades-pickups",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "scrolling-stage-visuals",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "question-battle-interface",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        }
+      ],
+      "search": {
+        "checkedPages": 0,
+        "outcomes": 0,
+        "overflowEvents": 0,
+        "requests": 0
+      },
+      "selectedButUnusedAssets": [],
+      "staleRenderedEvidence": [],
+      "status": "incomplete",
+      "unexplainedFallbacks": [],
+      "unresolvedRoles": [
+        "scholar-player",
+        "stage-enemies",
+        "stage-bosses",
+        "hostile-projectiles",
+        "answer-attacks",
+        "upgrades-pickups",
+        "scrolling-stage-visuals",
+        "question-battle-interface"
+      ],
+      "visualQuality": "requires_agent_review"
     }
   },
-  "version": 1
+  "version": 1,
+  "visualCoverage": {
+    "attempts": {},
+    "expected": {
+      "approvedRevision": 4,
+      "blueprintId": "gbp_92cb958a3dbb27de23f5aac7",
+      "digest": "9200ca148c2616195b6775e1dd26c733c7182405f56329283fbdf26c8bdacdb5",
+      "roles": [
+        {
+          "description": "A clearly readable 2D scholar character for scrolling bullet-hell movement, including movement, damage, defeat, and attack or correct-answer feedback states for keyboard and touch play.",
+          "id": "scholar-player",
+          "label": "Your playable scholar"
+        },
+        {
+          "description": "Distinct 2D hostile figures that embody misleading classical-Chinese meanings, with readable movement, attack, hit, and defeat states that remain clear amid dense projectile patterns.",
+          "id": "stage-enemies",
+          "label": "Your stage enemies"
+        },
+        {
+          "description": "Large, visually distinct 2D bosses for stage-ending battles, with phase, attack, damage, and defeat states that clearly communicate progression and the unlocking of the next wave.",
+          "id": "stage-bosses",
+          "label": "Your stage bosses"
+        },
+        {
+          "description": "A compact family of high-contrast 2D projectile visuals supporting varied bullet-hell patterns, with silhouettes and colors that stay legible against every scrolling stage.",
+          "id": "hostile-projectiles",
+          "label": "Your hostile projectile set"
+        },
+        {
+          "description": "Readable 2D player attacks and impact effects triggered by correct answers, visually separated from hostile fire and suitable for communicating stronger attacks or upgraded states.",
+          "id": "answer-attacks",
+          "label": "Your correct-answer attacks"
+        },
+        {
+          "description": "A small, consistent set of 2D collectible visuals for answer-earned upgrades, health or lives, and progression rewards, recognizable at bullet-hell scale without relying on text alone.",
+          "id": "upgrades-pickups",
+          "label": "Your upgrades and pickups"
+        },
+        {
+          "description": "Layered 2D stage imagery that supports continuous scrolling and a classical-Chinese setting while preserving strong contrast for the scholar, enemies, questions, and projectile patterns.",
+          "id": "scrolling-stage-visuals",
+          "label": "Your scrolling stage visuals"
+        },
+        {
+          "description": "A concise Traditional Chinese interface for questions, answer choices, explanations, score, health or lives, upgrades, boss status, and progression, designed for readable keyboard and touch interaction.",
+          "id": "question-battle-interface",
+          "label": "Your question and battle interface"
+        }
+      ]
+    },
+    "overflowEvents": 0,
+    "resolutions": {},
+    "version": 1
+  }
 }

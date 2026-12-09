@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "publicationOrigin": "https://wenhaibattle-6a5evmpv.manus.game",
+  "title": "文海破陣",
+  "description": "辨析三百個文言詞目、答題化刃、躲避錯義彈幕，逐卷迎戰墨海首領。",
+  "defaultCaptions": {
+    "x": "《文海破陣》以答為劍，破除三百詞目迷陣。",
+    "facebook": "以答為劍，破義迷陣——來《文海破陣》挑戰三百個文言詞目！",
+    "reddit": "我做了《文海破陣》：一款把文言詞義四選一和彈幕躲避結合起來的瀏覽器遊戲。",
+    "discord": "一起來玩《文海破陣》！三百個文言詞目，答對化刃，躲避錯義彈幕。"
+  },
+  "assets": {
+    "og": {
+      "digest": "sha256:be53e92769116c60debe8305e577d4325e0f1d054efe4fe3179ce3cc74271d46",
+      "path": "share/be53e92769116c60debe8305e577d4325e0f1d054efe4fe3179ce3cc74271d46.png",
+      "mime": "image/png",
+      "width": 2560,
+      "height": 1440,
+      "sizeBytes": 7625077,
+      "sourcePath": "assets/share/og.png"
+    },
+    "favicon": {
+      "digest": "sha256:00f3b5df04c67d2d9ce7a805932e01d6306674942fb9faa985fb4b0985127fa9",
+      "path": "share/00f3b5df04c67d2d9ce7a805932e01d6306674942fb9faa985fb4b0985127fa9.png",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "sizeBytes": 21761,
+      "sourcePath": "assets/share/favicon_128.png"
+    }
+  }
+}

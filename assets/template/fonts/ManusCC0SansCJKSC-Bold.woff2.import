@@ -2,10 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
+uid="uid://bl81wmlobsrnu"
+path="res://.godot/imported/ManusCC0SansCJKSC-Bold.woff2-18b8921464eb4cbd4d64050f3668c49e.fontdata"
 
 [deps]
 
 source_file="res://assets/template/fonts/ManusCC0SansCJKSC-Bold.woff2"
+dest_files=["res://.godot/imported/ManusCC0SansCJKSC-Bold.woff2-18b8921464eb4cbd4d64050f3668c49e.fontdata"]
 
 [params]
 

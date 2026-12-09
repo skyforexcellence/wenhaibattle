@@ -1,0 +1,2323 @@
+{
+  "schemaVersion": 1,
+  "title": "文言文常考詞目題庫",
+  "categories": [
+    {
+      "id": "high_frequency",
+      "name": "高頻字",
+      "count": 100
+    },
+    {
+      "id": "tongjia",
+      "name": "通假字",
+      "count": 100
+    },
+    {
+      "id": "ancient_modern",
+      "name": "古今異義",
+      "count": 100
+    }
+  ],
+  "items": [
+    {
+      "id": "H001",
+      "category": "高頻字",
+      "term": "之",
+      "meaning": "代詞：他、它；助詞：的；動詞：往、到",
+      "example": "「送孟浩然之廣陵」之：往"
+    },
+    {
+      "id": "H002",
+      "category": "高頻字",
+      "term": "其",
+      "meaning": "他／他們；那、其中；難道；大概",
+      "example": "「其真無馬邪」其：難道"
+    },
+    {
+      "id": "H003",
+      "category": "高頻字",
+      "term": "而",
+      "meaning": "並且；然而；就；修飾連接",
+      "example": "「學而時習之」而：並且"
+    },
+    {
+      "id": "H004",
+      "category": "高頻字",
+      "term": "以",
+      "meaning": "用、拿；因為；來；把",
+      "example": "「以刀劈狼首」以：用"
+    },
+    {
+      "id": "H005",
+      "category": "高頻字",
+      "term": "為",
+      "meaning": "做、成為；替、給；被；是",
+      "example": "「不足為外人道也」為：向、對"
+    },
+    {
+      "id": "H006",
+      "category": "高頻字",
+      "term": "者",
+      "meaning": "……的人／事；句中停頓標誌",
+      "example": "「知之者不如好之者」者：……的人"
+    },
+    {
+      "id": "H007",
+      "category": "高頻字",
+      "term": "也",
+      "meaning": "判斷或陳述語氣；句末停頓",
+      "example": "「此庸夫之怒也」也：判斷語氣"
+    },
+    {
+      "id": "H008",
+      "category": "高頻字",
+      "term": "乎",
+      "meaning": "嗎；呢；於、在；句中停頓",
+      "example": "「不亦說乎」乎：嗎"
+    },
+    {
+      "id": "H009",
+      "category": "高頻字",
+      "term": "焉",
+      "meaning": "於此、在其中；哪裡；句末語氣",
+      "example": "「三人行，必有我師焉」焉：於其中"
+    },
+    {
+      "id": "H010",
+      "category": "高頻字",
+      "term": "矣",
+      "meaning": "了；表示感嘆或判斷",
+      "example": "「甚矣，汝之不惠」矣：了／啊"
+    },
+    {
+      "id": "H011",
+      "category": "高頻字",
+      "term": "乃",
+      "meaning": "於是、才；竟然；你、你的",
+      "example": "「乃不知有漢」乃：竟然"
+    },
+    {
+      "id": "H012",
+      "category": "高頻字",
+      "term": "則",
+      "meaning": "就、便；那麼；法則",
+      "example": "「學而不思則罔」則：就"
+    },
+    {
+      "id": "H013",
+      "category": "高頻字",
+      "term": "於",
+      "meaning": "在；從；向；比；對",
+      "example": "「苛政猛於虎也」於：比"
+    },
+    {
+      "id": "H014",
+      "category": "高頻字",
+      "term": "何",
+      "meaning": "什麼；為什麼；哪裡；怎麼",
+      "example": "「子何恃而往」何：什麼"
+    },
+    {
+      "id": "H015",
+      "category": "高頻字",
+      "term": "安",
+      "meaning": "怎麼；哪裡；安定",
+      "example": "「燕雀安知鴻鵠之志哉」安：怎麼"
+    },
+    {
+      "id": "H016",
+      "category": "高頻字",
+      "term": "然",
+      "meaning": "這樣；然而；……的樣子",
+      "example": "「然則北通巫峽」然：既然如此"
+    },
+    {
+      "id": "H017",
+      "category": "高頻字",
+      "term": "故",
+      "meaning": "所以；原來；舊的、原來的",
+      "example": "「故人不獨親其親」故：因此"
+    },
+    {
+      "id": "H018",
+      "category": "高頻字",
+      "term": "固",
+      "meaning": "本來；堅固；堅決",
+      "example": "「汝心之固，固不可徹」固：頑固"
+    },
+    {
+      "id": "H019",
+      "category": "高頻字",
+      "term": "皆",
+      "meaning": "都、全",
+      "example": "「皆若空游無所依」皆：都"
+    },
+    {
+      "id": "H020",
+      "category": "高頻字",
+      "term": "悉",
+      "meaning": "全、都；詳盡",
+      "example": "「悉以咨之」悉：都"
+    },
+    {
+      "id": "H021",
+      "category": "高頻字",
+      "term": "咸",
+      "meaning": "全、都",
+      "example": "「村中聞有此人，咸來問訊」咸：都"
+    },
+    {
+      "id": "H022",
+      "category": "高頻字",
+      "term": "俱",
+      "meaning": "一起；全、都",
+      "example": "「二者不可得兼」俱：全、都"
+    },
+    {
+      "id": "H023",
+      "category": "高頻字",
+      "term": "頗",
+      "meaning": "很、相當；稍微",
+      "example": "「頗有此內」頗：稍微／略"
+    },
+    {
+      "id": "H024",
+      "category": "高頻字",
+      "term": "少",
+      "meaning": "不多；稍微；年輕",
+      "example": "「少時，一狼徑去」少：一會兒"
+    },
+    {
+      "id": "H025",
+      "category": "高頻字",
+      "term": "稍",
+      "meaning": "漸漸；稍微",
+      "example": "「稍稍賓客其父」稍稍：漸漸"
+    },
+    {
+      "id": "H026",
+      "category": "高頻字",
+      "term": "將",
+      "meaning": "將要；率領；拿、用",
+      "example": "「公將戰」將：將要"
+    },
+    {
+      "id": "H027",
+      "category": "高頻字",
+      "term": "且",
+      "meaning": "尚且；將要；並且",
+      "example": "「且焉置土石」且：況且"
+    },
+    {
+      "id": "H028",
+      "category": "高頻字",
+      "term": "嘗",
+      "meaning": "曾經；品嘗",
+      "example": "「嘗貽餘核舟一」嘗：曾經"
+    },
+    {
+      "id": "H029",
+      "category": "高頻字",
+      "term": "曾",
+      "meaning": "曾經；竟然；增加（通「增」時）",
+      "example": "「曾益其所不能」曾：增加（通假）"
+    },
+    {
+      "id": "H030",
+      "category": "高頻字",
+      "term": "向",
+      "meaning": "從前；朝向；接近",
+      "example": "「尋向所志」向：先前"
+    },
+    {
+      "id": "H031",
+      "category": "高頻字",
+      "term": "既",
+      "meaning": "已經；既然",
+      "example": "「既出，得其船」既：已經"
+    },
+    {
+      "id": "H032",
+      "category": "高頻字",
+      "term": "既而",
+      "meaning": "不久、接著",
+      "example": "「既而風定天清」既而：不久"
+    },
+    {
+      "id": "H033",
+      "category": "高頻字",
+      "term": "遂",
+      "meaning": "於是、就；成功",
+      "example": "「遂迷，不復得路」遂：於是"
+    },
+    {
+      "id": "H034",
+      "category": "高頻字",
+      "term": "乃至",
+      "meaning": "甚至、竟至",
+      "example": "「乃至於此」乃至：甚至到了"
+    },
+    {
+      "id": "H035",
+      "category": "高頻字",
+      "term": "旋",
+      "meaning": "不久；立即；轉身",
+      "example": "「旋見一白酋督印度卒」旋：不久"
+    },
+    {
+      "id": "H036",
+      "category": "高頻字",
+      "term": "俄",
+      "meaning": "一會兒、不久",
+      "example": "「俄而雪驟」俄而：不久"
+    },
+    {
+      "id": "H037",
+      "category": "高頻字",
+      "term": "頃",
+      "meaning": "一會兒；不久",
+      "example": "「頃刻兩斃」頃刻：片刻"
+    },
+    {
+      "id": "H038",
+      "category": "高頻字",
+      "term": "會",
+      "meaning": "恰逢；會合；理解、領會",
+      "example": "「會天大雨」會：適逢"
+    },
+    {
+      "id": "H039",
+      "category": "高頻字",
+      "term": "適",
+      "meaning": "恰好；到、往；適合",
+      "example": "「適與野情愜」適：恰好"
+    },
+    {
+      "id": "H040",
+      "category": "高頻字",
+      "term": "方",
+      "meaning": "正在；才；方圓、方向",
+      "example": "「方其遠出海門」方：當、正在"
+    },
+    {
+      "id": "H041",
+      "category": "高頻字",
+      "term": "旦",
+      "meaning": "早晨；天亮",
+      "example": "「每至晴初霜旦」旦：早晨"
+    },
+    {
+      "id": "H042",
+      "category": "高頻字",
+      "term": "暮",
+      "meaning": "傍晚；日落",
+      "example": "「暮投石壕村」暮：傍晚"
+    },
+    {
+      "id": "H043",
+      "category": "高頻字",
+      "term": "旦日",
+      "meaning": "第二天",
+      "example": "「旦日，卒中往往語」旦日：明天"
+    },
+    {
+      "id": "H044",
+      "category": "高頻字",
+      "term": "朝",
+      "meaning": "早晨；朝見；朝廷",
+      "example": "「朝而往，暮而歸」朝：早晨"
+    },
+    {
+      "id": "H045",
+      "category": "高頻字",
+      "term": "夕",
+      "meaning": "傍晚；夜晚",
+      "example": "「朝而往，暮而歸」暮即夕：傍晚"
+    },
+    {
+      "id": "H046",
+      "category": "高頻字",
+      "term": "謝",
+      "meaning": "道歉；推辭；告訴、告別；凋謝",
+      "example": "「秦王恐其破璧，乃辭謝」謝：道歉"
+    },
+    {
+      "id": "H047",
+      "category": "高頻字",
+      "term": "辭",
+      "meaning": "言辭；推辭；告別",
+      "example": "「停數日，辭去」辭：告別"
+    },
+    {
+      "id": "H048",
+      "category": "高頻字",
+      "term": "顧",
+      "meaning": "回頭看；只是、但；拜訪",
+      "example": "「顧野有麥場」顧：看"
+    },
+    {
+      "id": "H049",
+      "category": "高頻字",
+      "term": "走",
+      "meaning": "跑；逃跑",
+      "example": "「扁鵲望桓侯而還走」走：跑"
+    },
+    {
+      "id": "H050",
+      "category": "高頻字",
+      "term": "趨",
+      "meaning": "快步走；奔向、趨向",
+      "example": "「嘗趨百里外」趨：快步走"
+    },
+    {
+      "id": "H051",
+      "category": "高頻字",
+      "term": "亡",
+      "meaning": "逃亡；失去；滅亡；沒有（通假用法）",
+      "example": "「今亡亦死」亡：逃亡"
+    },
+    {
+      "id": "H052",
+      "category": "高頻字",
+      "term": "遺",
+      "meaning": "遺失；留下；送給",
+      "example": "「是以先帝簡拔以遺陛下」遺：給予"
+    },
+    {
+      "id": "H053",
+      "category": "高頻字",
+      "term": "舉",
+      "meaning": "舉起；推薦；全、皆；發動",
+      "example": "「傅說舉於版築之間」舉：被舉用"
+    },
+    {
+      "id": "H054",
+      "category": "高頻字",
+      "term": "發",
+      "meaning": "發出；啟封；征發；起用",
+      "example": "「舜發於畎畝之中」發：被起用"
+    },
+    {
+      "id": "H055",
+      "category": "高頻字",
+      "term": "征",
+      "meaning": "征伐；徵召；驗證",
+      "example": "「征於色，發於聲」征：表現、徵驗"
+    },
+    {
+      "id": "H056",
+      "category": "高頻字",
+      "term": "伐",
+      "meaning": "砍伐；攻打；自誇",
+      "example": "「伐竹取道」伐：砍伐"
+    },
+    {
+      "id": "H057",
+      "category": "高頻字",
+      "term": "報",
+      "meaning": "回報；回答；報答",
+      "example": "「求人可使報秦者」報：回覆、答覆"
+    },
+    {
+      "id": "H058",
+      "category": "高頻字",
+      "term": "復",
+      "meaning": "再、又；恢復；回答",
+      "example": "「不復出焉」復：再"
+    },
+    {
+      "id": "H059",
+      "category": "高頻字",
+      "term": "更",
+      "meaning": "更換；再、又；更加",
+      "example": "「即更刮目相待」更：重新"
+    },
+    {
+      "id": "H060",
+      "category": "高頻字",
+      "term": "易",
+      "meaning": "交換；容易；改變",
+      "example": "「寒暑易節」易：交換、更替"
+    },
+    {
+      "id": "H061",
+      "category": "高頻字",
+      "term": "益",
+      "meaning": "增加；更加；好處",
+      "example": "「曾益其所不能」益：增加"
+    },
+    {
+      "id": "H062",
+      "category": "高頻字",
+      "term": "損",
+      "meaning": "減少；損害",
+      "example": "「斟酌損益」損：減少"
+    },
+    {
+      "id": "H063",
+      "category": "高頻字",
+      "term": "勝",
+      "meaning": "能承受；勝過；盡、完",
+      "example": "「刑人如恐不勝」勝：盡"
+    },
+    {
+      "id": "H064",
+      "category": "高頻字",
+      "term": "堪",
+      "meaning": "能忍受、能承受",
+      "example": "「更那堪冷落清秋節」堪：忍受"
+    },
+    {
+      "id": "H065",
+      "category": "高頻字",
+      "term": "任",
+      "meaning": "擔當；任用；聽憑",
+      "example": "「任重而道遠」任：責任"
+    },
+    {
+      "id": "H066",
+      "category": "高頻字",
+      "term": "當",
+      "meaning": "應當；面對；抵擋；將要",
+      "example": "「當獎率三軍」當：應當"
+    },
+    {
+      "id": "H067",
+      "category": "高頻字",
+      "term": "得",
+      "meaning": "得到；能夠；適合、得當",
+      "example": "「得之心而寓之酒也」得：領會"
+    },
+    {
+      "id": "H068",
+      "category": "高頻字",
+      "term": "具",
+      "meaning": "具備；詳細；器具",
+      "example": "「此人一一為具言所聞」具：詳細"
+    },
+    {
+      "id": "H069",
+      "category": "高頻字",
+      "term": "施",
+      "meaning": "施行；給予；延及",
+      "example": "「施施而行」施：慢步行走（語境義）"
+    },
+    {
+      "id": "H070",
+      "category": "高頻字",
+      "term": "行",
+      "meaning": "行走；行為；將要；品行",
+      "example": "「陳勝、吳廣皆次當行」行：行伍"
+    },
+    {
+      "id": "H071",
+      "category": "高頻字",
+      "term": "乘",
+      "meaning": "騎、坐；趁著；車乘",
+      "example": "「公與之乘」乘：同乘一車"
+    },
+    {
+      "id": "H072",
+      "category": "高頻字",
+      "term": "駕",
+      "meaning": "駕車；乘車；凌駕",
+      "example": "「為之駕」駕：駕車"
+    },
+    {
+      "id": "H073",
+      "category": "高頻字",
+      "term": "罷",
+      "meaning": "停止；罷免；結束",
+      "example": "「罷黜百家」罷：廢止"
+    },
+    {
+      "id": "H074",
+      "category": "高頻字",
+      "term": "休",
+      "meaning": "停止；休息；吉慶",
+      "example": "「休祲降於天」休：吉祥"
+    },
+    {
+      "id": "H075",
+      "category": "高頻字",
+      "term": "居",
+      "meaning": "居住；停留；經過（時間）",
+      "example": "「居十日」居：過了"
+    },
+    {
+      "id": "H076",
+      "category": "高頻字",
+      "term": "處",
+      "meaning": "處所；居住；處置",
+      "example": "「幽居而不改其樂」居：處於"
+    },
+    {
+      "id": "H077",
+      "category": "高頻字",
+      "term": "置",
+      "meaning": "放置；安置；購置",
+      "example": "「且焉置土石」置：放置"
+    },
+    {
+      "id": "H078",
+      "category": "高頻字",
+      "term": "立",
+      "meaning": "站立；建立；立即",
+      "example": "「立有間」立：一會兒"
+    },
+    {
+      "id": "H079",
+      "category": "高頻字",
+      "term": "卒",
+      "meaning": "士兵；終於；突然（通假用法）",
+      "example": "「卒獲有所聞」卒：終於"
+    },
+    {
+      "id": "H080",
+      "category": "高頻字",
+      "term": "率",
+      "meaning": "帶領；大致、全都；遵循",
+      "example": "「率妻子邑人來此絕境」率：帶領"
+    },
+    {
+      "id": "H081",
+      "category": "高頻字",
+      "term": "從",
+      "meaning": "跟從；聽從；自、由；堂房親屬",
+      "example": "「從小丘西行百二十步」從：由"
+    },
+    {
+      "id": "H082",
+      "category": "高頻字",
+      "term": "逆",
+      "meaning": "迎接；違背；預先",
+      "example": "「璧有瑕，請指示王」逆：迎接（語境辨析）"
+    },
+    {
+      "id": "H083",
+      "category": "高頻字",
+      "term": "及",
+      "meaning": "到；趕上；和、與",
+      "example": "「及郡下，詣太守」及：到了"
+    },
+    {
+      "id": "H084",
+      "category": "高頻字",
+      "term": "逮",
+      "meaning": "到、及；逮捕",
+      "example": "「逮奉聖朝」逮：及至"
+    },
+    {
+      "id": "H085",
+      "category": "高頻字",
+      "term": "具體",
+      "meaning": "形體完備；具體（古今義有別）",
+      "example": "「亦雁蕩具體而微者」具體：形體齊備"
+    },
+    {
+      "id": "H086",
+      "category": "高頻字",
+      "term": "奇",
+      "meaning": "奇特；以……為奇；零數、餘數",
+      "example": "「明有奇巧人曰王叔遠」奇：奇特"
+    },
+    {
+      "id": "H087",
+      "category": "高頻字",
+      "term": "怪",
+      "meaning": "奇異；以……為怪；責怪",
+      "example": "「怪石亂臥」怪：奇異"
+    },
+    {
+      "id": "H088",
+      "category": "高頻字",
+      "term": "異",
+      "meaning": "不同；奇異；認為奇異",
+      "example": "「漁人甚異之」異：對……感到詫異"
+    },
+    {
+      "id": "H089",
+      "category": "高頻字",
+      "term": "善",
+      "meaning": "好、善良；擅長；友好",
+      "example": "「京中有善口技者」善：擅長"
+    },
+    {
+      "id": "H090",
+      "category": "高頻字",
+      "term": "信",
+      "meaning": "誠信；相信；確實；信物",
+      "example": "「願陛下親之信之」信：信任"
+    },
+    {
+      "id": "H091",
+      "category": "高頻字",
+      "term": "忠",
+      "meaning": "忠誠；盡心竭力",
+      "example": "「忠之屬也」忠：盡力做好分內事"
+    },
+    {
+      "id": "H092",
+      "category": "高頻字",
+      "term": "義",
+      "meaning": "合宜的道理；正義；情誼",
+      "example": "「捨生而取義者也」義：正義"
+    },
+    {
+      "id": "H093",
+      "category": "高頻字",
+      "term": "利",
+      "meaning": "有利；利益；鋒利",
+      "example": "「兵革非不堅利也」利：鋒利"
+    },
+    {
+      "id": "H094",
+      "category": "高頻字",
+      "term": "兵",
+      "meaning": "兵器；軍隊；士兵；戰爭",
+      "example": "「兵革非不堅利也」兵：兵器"
+    },
+    {
+      "id": "H095",
+      "category": "高頻字",
+      "term": "徒",
+      "meaning": "只、僅；徒步；門徒、同黨",
+      "example": "「徒以有先生也」徒：只"
+    },
+    {
+      "id": "H096",
+      "category": "高頻字",
+      "term": "但",
+      "meaning": "只、只是；不過",
+      "example": "「但少閒人如吾兩人者耳」但：只"
+    },
+    {
+      "id": "H097",
+      "category": "高頻字",
+      "term": "特",
+      "meaning": "只、僅；特別；獨自",
+      "example": "「相如度秦王特以詐佯為予趙城」特：只"
+    },
+    {
+      "id": "H098",
+      "category": "高頻字",
+      "term": "直",
+      "meaning": "只、只是；價值；挺直",
+      "example": "「直不百步耳」直：只是"
+    },
+    {
+      "id": "H099",
+      "category": "高頻字",
+      "term": "徒然",
+      "meaning": "白白地；僅僅如此",
+      "example": "「徒然無益」徒然：白費力氣"
+    },
+    {
+      "id": "H100",
+      "category": "高頻字",
+      "term": "固然",
+      "meaning": "本來如此；當然",
+      "example": "「固然如此」固：本來"
+    },
+    {
+      "id": "T001",
+      "category": "通假字",
+      "term": "說 → 悅",
+      "borrowed": "說",
+      "original": "悅",
+      "meaning": "喜悅",
+      "example": "學而時習之，不亦說乎"
+    },
+    {
+      "id": "T002",
+      "category": "通假字",
+      "term": "女 → 汝",
+      "borrowed": "女",
+      "original": "汝",
+      "meaning": "你",
+      "example": "誨女知之乎"
+    },
+    {
+      "id": "T003",
+      "category": "通假字",
+      "term": "知 → 智",
+      "borrowed": "知",
+      "original": "智",
+      "meaning": "智慧；特定文本中「知」可通「智」",
+      "example": "學而不思則罔，思而不學則殆（知者之辨）"
+    },
+    {
+      "id": "T004",
+      "category": "通假字",
+      "term": "有 → 又",
+      "borrowed": "有",
+      "original": "又",
+      "meaning": "又",
+      "example": "吾十有五而志於學"
+    },
+    {
+      "id": "T005",
+      "category": "通假字",
+      "term": "亡 → 無",
+      "borrowed": "亡",
+      "original": "無",
+      "meaning": "沒有",
+      "example": "河曲智叟亡以應"
+    },
+    {
+      "id": "T006",
+      "category": "通假字",
+      "term": "反 → 返",
+      "borrowed": "反",
+      "original": "返",
+      "meaning": "返回",
+      "example": "寒暑易節，始一反焉"
+    },
+    {
+      "id": "T007",
+      "category": "通假字",
+      "term": "惠 → 慧",
+      "borrowed": "惠",
+      "original": "慧",
+      "meaning": "聰明",
+      "example": "甚矣，汝之不惠"
+    },
+    {
+      "id": "T008",
+      "category": "通假字",
+      "term": "厝 → 措",
+      "borrowed": "厝",
+      "original": "措",
+      "meaning": "放置",
+      "example": "一厝朔東，一厝雍南"
+    },
+    {
+      "id": "T009",
+      "category": "通假字",
+      "term": "指 → 旨",
+      "borrowed": "指",
+      "original": "旨",
+      "meaning": "意旨",
+      "example": "其稱文小而其指極大"
+    },
+    {
+      "id": "T010",
+      "category": "通假字",
+      "term": "見 → 現",
+      "borrowed": "見",
+      "original": "現",
+      "meaning": "顯現",
+      "example": "風吹草低見牛羊"
+    },
+    {
+      "id": "T011",
+      "category": "通假字",
+      "term": "被 → 披",
+      "borrowed": "被",
+      "original": "披",
+      "meaning": "穿著",
+      "example": "將軍身被堅執銳"
+    },
+    {
+      "id": "T012",
+      "category": "通假字",
+      "term": "奉 → 捧",
+      "borrowed": "奉",
+      "original": "捧",
+      "meaning": "捧著",
+      "example": "臣願奉璧往使"
+    },
+    {
+      "id": "T013",
+      "category": "通假字",
+      "term": "直 → 值",
+      "borrowed": "直",
+      "original": "值",
+      "meaning": "價值",
+      "example": "豈直五百里哉"
+    },
+    {
+      "id": "T014",
+      "category": "通假字",
+      "term": "裁 → 才",
+      "borrowed": "裁",
+      "original": "才",
+      "meaning": "僅、剛剛",
+      "example": "手裁舉，則又超忽而躍"
+    },
+    {
+      "id": "T015",
+      "category": "通假字",
+      "term": "蚤 → 早",
+      "borrowed": "蚤",
+      "original": "早",
+      "meaning": "早",
+      "example": "蚤起，施從良人之所之"
+    },
+    {
+      "id": "T016",
+      "category": "通假字",
+      "term": "孰 → 熟",
+      "borrowed": "孰",
+      "original": "熟",
+      "meaning": "仔細",
+      "example": "孰視之，自以為不如"
+    },
+    {
+      "id": "T017",
+      "category": "通假字",
+      "term": "要 → 邀",
+      "borrowed": "要",
+      "original": "邀",
+      "meaning": "邀請",
+      "example": "張良出，要項伯"
+    },
+    {
+      "id": "T018",
+      "category": "通假字",
+      "term": "倍 → 背",
+      "borrowed": "倍",
+      "original": "背",
+      "meaning": "背棄",
+      "example": "願伯具言臣之不敢倍德也"
+    },
+    {
+      "id": "T019",
+      "category": "通假字",
+      "term": "具 → 俱",
+      "borrowed": "具",
+      "original": "俱",
+      "meaning": "全、都",
+      "example": "政通人和，百廢具興"
+    },
+    {
+      "id": "T020",
+      "category": "通假字",
+      "term": "當 → 倘",
+      "borrowed": "當",
+      "original": "倘",
+      "meaning": "倘若；版本有異",
+      "example": "今若遣此婦，終老不復取（「當」於某些異文作倘）"
+    },
+    {
+      "id": "T021",
+      "category": "通假字",
+      "term": "闕 → 缺",
+      "borrowed": "闕",
+      "original": "缺",
+      "meaning": "缺失",
+      "example": "必能裨補闕漏"
+    },
+    {
+      "id": "T022",
+      "category": "通假字",
+      "term": "信 → 伸",
+      "borrowed": "信",
+      "original": "伸",
+      "meaning": "伸張",
+      "example": "孤不度德量力，欲信大義於天下"
+    },
+    {
+      "id": "T023",
+      "category": "通假字",
+      "term": "衡 → 橫",
+      "borrowed": "衡",
+      "original": "橫",
+      "meaning": "合縱連橫之「橫」",
+      "example": "外連衡而鬥諸侯"
+    },
+    {
+      "id": "T024",
+      "category": "通假字",
+      "term": "離 → 罹",
+      "borrowed": "離",
+      "original": "罹",
+      "meaning": "遭受",
+      "example": "百姓離秦之酷"
+    },
+    {
+      "id": "T025",
+      "category": "通假字",
+      "term": "適 → 謫",
+      "borrowed": "適",
+      "original": "謫",
+      "meaning": "遠謫、充軍",
+      "example": "發閭左適戍漁陽"
+    },
+    {
+      "id": "T026",
+      "category": "通假字",
+      "term": "唱 → 倡",
+      "borrowed": "唱",
+      "original": "倡",
+      "meaning": "倡導；「唱」通「倡」見相關古籍用例",
+      "example": "予有亂臣十人，同心同德"
+    },
+    {
+      "id": "T027",
+      "category": "通假字",
+      "term": "景 → 影",
+      "borrowed": "景",
+      "original": "影",
+      "meaning": "影子",
+      "example": "影布石上"
+    },
+    {
+      "id": "T028",
+      "category": "通假字",
+      "term": "辟 → 避",
+      "borrowed": "辟",
+      "original": "避",
+      "meaning": "退避",
+      "example": "使者大喜，如惠語以讓單于，單于視左右而驚，謝漢使曰……（辟易）"
+    },
+    {
+      "id": "T029",
+      "category": "通假字",
+      "term": "邪 → 耶",
+      "borrowed": "邪",
+      "original": "耶",
+      "meaning": "語氣詞「嗎」",
+      "example": "孤豈欲卿治經為博士邪"
+    },
+    {
+      "id": "T030",
+      "category": "通假字",
+      "term": "從 → 縱",
+      "borrowed": "從",
+      "original": "縱",
+      "meaning": "合縱",
+      "example": "合從締交，相與為一"
+    },
+    {
+      "id": "T031",
+      "category": "通假字",
+      "term": "畔 → 叛",
+      "borrowed": "畔",
+      "original": "叛",
+      "meaning": "背叛",
+      "example": "親戚畔之"
+    },
+    {
+      "id": "T032",
+      "category": "通假字",
+      "term": "田 → 畋",
+      "borrowed": "田",
+      "original": "畋",
+      "meaning": "打獵",
+      "example": "今有人日攘其鄰之雞者……（田獵義例）"
+    },
+    {
+      "id": "T033",
+      "category": "通假字",
+      "term": "錯 → 措",
+      "borrowed": "錯",
+      "original": "措",
+      "meaning": "放置、留意",
+      "example": "以君為長者，故不錯意也"
+    },
+    {
+      "id": "T034",
+      "category": "通假字",
+      "term": "文 → 紋",
+      "borrowed": "文",
+      "original": "紋",
+      "meaning": "花紋",
+      "example": "其中往來種作，男女衣著，悉如外人（「文」通「紋」見古文用例）"
+    },
+    {
+      "id": "T035",
+      "category": "通假字",
+      "term": "內 → 納",
+      "borrowed": "內",
+      "original": "納",
+      "meaning": "接納、讓進入",
+      "example": "距關，毋內諸侯"
+    },
+    {
+      "id": "T036",
+      "category": "通假字",
+      "term": "不 → 否",
+      "borrowed": "不",
+      "original": "否",
+      "meaning": "不（否定回答）",
+      "example": "或師焉，或不焉"
+    },
+    {
+      "id": "T037",
+      "category": "通假字",
+      "term": "無 → 毋",
+      "borrowed": "無",
+      "original": "毋",
+      "meaning": "不要",
+      "example": "無使滋蔓，蔓難圖也"
+    },
+    {
+      "id": "T038",
+      "category": "通假字",
+      "term": "止 → 只",
+      "borrowed": "止",
+      "original": "只",
+      "meaning": "僅、只；特定文本用字",
+      "example": "讀書百遍，其義自見（古本「見」）"
+    },
+    {
+      "id": "T039",
+      "category": "通假字",
+      "term": "縣 → 懸",
+      "borrowed": "縣",
+      "original": "懸",
+      "meaning": "懸掛",
+      "example": "縣梁刺股"
+    },
+    {
+      "id": "T040",
+      "category": "通假字",
+      "term": "卒 → 猝",
+      "borrowed": "卒",
+      "original": "猝",
+      "meaning": "突然",
+      "example": "卒然問曰：「天下惡乎定？」"
+    },
+    {
+      "id": "T041",
+      "category": "通假字",
+      "term": "而 → 爾",
+      "borrowed": "而",
+      "original": "爾",
+      "meaning": "你",
+      "example": "由，誨女知之乎！知之為知之，不知為不知，是知也（古本「而」借作爾）"
+    },
+    {
+      "id": "T042",
+      "category": "通假字",
+      "term": "屬 → 囑",
+      "borrowed": "屬",
+      "original": "囑",
+      "meaning": "託付",
+      "example": "屬予作文以記之"
+    },
+    {
+      "id": "T043",
+      "category": "通假字",
+      "term": "為 → 謂",
+      "borrowed": "為",
+      "original": "謂",
+      "meaning": "認為；古書異文中為可借謂",
+      "example": "以為且噬己也，甚恐"
+    },
+    {
+      "id": "T044",
+      "category": "通假字",
+      "term": "采 → 彩",
+      "borrowed": "采",
+      "original": "彩",
+      "meaning": "色彩",
+      "example": "兩岸石壁，五色交輝（古籍「采」表色彩）"
+    },
+    {
+      "id": "T045",
+      "category": "通假字",
+      "term": "還 → 旋",
+      "borrowed": "還",
+      "original": "旋",
+      "meaning": "立即、隨即（古書借用）",
+      "example": "一日還至，一日不還至"
+    },
+    {
+      "id": "T046",
+      "category": "通假字",
+      "term": "須 → 需",
+      "borrowed": "須",
+      "original": "需",
+      "meaning": "需要",
+      "example": "不須放屁，試看天地翻覆（古籍用例）"
+    },
+    {
+      "id": "T047",
+      "category": "通假字",
+      "term": "施 → 迤",
+      "borrowed": "施",
+      "original": "迤",
+      "meaning": "斜行、迤邐（古注用字）",
+      "example": "施施而行，漫漫而遊"
+    },
+    {
+      "id": "T048",
+      "category": "通假字",
+      "term": "罔 → 網",
+      "borrowed": "罔",
+      "original": "網",
+      "meaning": "網狀物",
+      "example": "罔薜荔兮為帷"
+    },
+    {
+      "id": "T049",
+      "category": "通假字",
+      "term": "坐 → 座",
+      "borrowed": "坐",
+      "original": "座",
+      "meaning": "座位、在座的人",
+      "example": "滿坐寂然，無敢譁者"
+    },
+    {
+      "id": "T050",
+      "category": "通假字",
+      "term": "尊 → 樽",
+      "borrowed": "尊",
+      "original": "樽",
+      "meaning": "酒器",
+      "example": "金樽清酒斗十千"
+    },
+    {
+      "id": "T051",
+      "category": "通假字",
+      "term": "沈 → 沉",
+      "borrowed": "沈",
+      "original": "沉",
+      "meaning": "沉沒",
+      "example": "沈舟側畔千帆過"
+    },
+    {
+      "id": "T052",
+      "category": "通假字",
+      "term": "版 → 板",
+      "borrowed": "版",
+      "original": "板",
+      "meaning": "雕版",
+      "example": "板印書籍，唐人尚未盛為之"
+    },
+    {
+      "id": "T053",
+      "category": "通假字",
+      "term": "鈆 → 鉛",
+      "borrowed": "鈆",
+      "original": "鉛",
+      "meaning": "鉛",
+      "example": "鈆刀為銛"
+    },
+    {
+      "id": "T054",
+      "category": "通假字",
+      "term": "取 → 娶",
+      "borrowed": "取",
+      "original": "娶",
+      "meaning": "娶妻",
+      "example": "今若遣此婦，終老不復取"
+    },
+    {
+      "id": "T055",
+      "category": "通假字",
+      "term": "趣 → 趨",
+      "borrowed": "趣",
+      "original": "趨",
+      "meaning": "趨向、取向",
+      "example": "趣舍萬殊，靜躁不同"
+    },
+    {
+      "id": "T056",
+      "category": "通假字",
+      "term": "亨 → 烹",
+      "borrowed": "亨",
+      "original": "烹",
+      "meaning": "烹煮",
+      "example": "亨羊宰牛且為樂"
+    },
+    {
+      "id": "T057",
+      "category": "通假字",
+      "term": "識 → 志",
+      "borrowed": "識",
+      "original": "志",
+      "meaning": "記住",
+      "example": "默而識之"
+    },
+    {
+      "id": "T058",
+      "category": "通假字",
+      "term": "畜 → 蓄",
+      "borrowed": "畜",
+      "original": "蓄",
+      "meaning": "積蓄",
+      "example": "故舊不遺，則民不偷（古文借用語例）"
+    },
+    {
+      "id": "T059",
+      "category": "通假字",
+      "term": "盍 → 何不",
+      "borrowed": "盍",
+      "original": "何不",
+      "meaning": "何不",
+      "example": "盍各言爾志"
+    },
+    {
+      "id": "T060",
+      "category": "通假字",
+      "term": "讎 → 仇",
+      "borrowed": "讎",
+      "original": "仇",
+      "meaning": "仇敵",
+      "example": "祁奚請老，晉侯問嗣焉……（讎有仇敵義）"
+    },
+    {
+      "id": "T061",
+      "category": "通假字",
+      "term": "繇 → 由",
+      "borrowed": "繇",
+      "original": "由",
+      "meaning": "由、因",
+      "example": "田畯至喜，攘其左右（古籍借字）"
+    },
+    {
+      "id": "T062",
+      "category": "通假字",
+      "term": "罷 → 疲",
+      "borrowed": "罷",
+      "original": "疲",
+      "meaning": "疲憊",
+      "example": "罷夫羸老易子而咬其骨"
+    },
+    {
+      "id": "T063",
+      "category": "通假字",
+      "term": "句 → 勾",
+      "borrowed": "句",
+      "original": "勾",
+      "meaning": "勾踐之「勾」",
+      "example": "句踐之地，南至於句無"
+    },
+    {
+      "id": "T064",
+      "category": "通假字",
+      "term": "纇 → 類",
+      "borrowed": "纇",
+      "original": "類",
+      "meaning": "類似",
+      "example": "頗類此（古文借字例）"
+    },
+    {
+      "id": "T065",
+      "category": "通假字",
+      "term": "錫 → 賜",
+      "borrowed": "錫",
+      "original": "賜",
+      "meaning": "賜予",
+      "example": "錫我百朋"
+    },
+    {
+      "id": "T066",
+      "category": "通假字",
+      "term": "佗 → 他",
+      "borrowed": "佗",
+      "original": "他",
+      "meaning": "其他、別的",
+      "example": "佗日月之逝"
+    },
+    {
+      "id": "T067",
+      "category": "通假字",
+      "term": "錯 → 厝",
+      "borrowed": "錯",
+      "original": "厝",
+      "meaning": "放置",
+      "example": "一厝朔東，一厝雍南"
+    },
+    {
+      "id": "T068",
+      "category": "通假字",
+      "term": "涂 → 途",
+      "borrowed": "涂",
+      "original": "途",
+      "meaning": "道路",
+      "example": "涂有餓莩而不知發"
+    },
+    {
+      "id": "T069",
+      "category": "通假字",
+      "term": "說 → 脫",
+      "borrowed": "說",
+      "original": "脫",
+      "meaning": "解脫；依文義判斷",
+      "example": "天下之士，合從相聚於趙而欲攻秦，秦相如恐其說（特定古籍借用）"
+    },
+    {
+      "id": "T070",
+      "category": "通假字",
+      "term": "厭 → 饜",
+      "borrowed": "厭",
+      "original": "饜",
+      "meaning": "飽足",
+      "example": "吾飽食而遨遊，泛若不繫之舟（厭足義）"
+    },
+    {
+      "id": "T071",
+      "category": "通假字",
+      "term": "采 → 採",
+      "borrowed": "采",
+      "original": "採",
+      "meaning": "採摘",
+      "example": "采薇采薇，薇亦作止"
+    },
+    {
+      "id": "T072",
+      "category": "通假字",
+      "term": "絜 → 潔",
+      "borrowed": "絜",
+      "original": "潔",
+      "meaning": "清潔、準則（本字常作「絜」）",
+      "example": "絜矩之道"
+    },
+    {
+      "id": "T073",
+      "category": "通假字",
+      "term": "覺 → 醒",
+      "borrowed": "覺",
+      "original": "醒",
+      "meaning": "醒來",
+      "example": "一夫夜呼，亂者四應，倉皇東出，未及見賊而士卒離散（覺醒義）"
+    },
+    {
+      "id": "T074",
+      "category": "通假字",
+      "term": "郤 → 隙",
+      "borrowed": "郤",
+      "original": "隙",
+      "meaning": "隔閡",
+      "example": "令將軍與臣有郤"
+    },
+    {
+      "id": "T075",
+      "category": "通假字",
+      "term": "奉 → 俸",
+      "borrowed": "奉",
+      "original": "俸",
+      "meaning": "俸祿",
+      "example": "位尊而無功，奉厚而無勞"
+    },
+    {
+      "id": "T076",
+      "category": "通假字",
+      "term": "輯 → 集",
+      "borrowed": "輯",
+      "original": "集",
+      "meaning": "收集",
+      "example": "輯錄成書"
+    },
+    {
+      "id": "T077",
+      "category": "通假字",
+      "term": "讁 → 謫",
+      "borrowed": "讁",
+      "original": "謫",
+      "meaning": "貶謫、充軍",
+      "example": "適戍漁陽"
+    },
+    {
+      "id": "T078",
+      "category": "通假字",
+      "term": "輮 → 煣",
+      "borrowed": "輮",
+      "original": "煣",
+      "meaning": "以火烤彎木材",
+      "example": "木直中繩，輮以為輪"
+    },
+    {
+      "id": "T079",
+      "category": "通假字",
+      "term": "暴 → 曝",
+      "borrowed": "暴",
+      "original": "曝",
+      "meaning": "曬乾",
+      "example": "雖有槁暴，不復挺者"
+    },
+    {
+      "id": "T080",
+      "category": "通假字",
+      "term": "生 → 性",
+      "borrowed": "生",
+      "original": "性",
+      "meaning": "天性、本性",
+      "example": "君子生非異也，善假於物也"
+    },
+    {
+      "id": "T081",
+      "category": "通假字",
+      "term": "受 → 授",
+      "borrowed": "受",
+      "original": "授",
+      "meaning": "傳授",
+      "example": "師者，所以傳道受業解惑也"
+    },
+    {
+      "id": "T082",
+      "category": "通假字",
+      "term": "拂 → 弼",
+      "borrowed": "拂",
+      "original": "弼",
+      "meaning": "輔弼、輔佐",
+      "example": "入則無法家拂士"
+    },
+    {
+      "id": "T083",
+      "category": "通假字",
+      "term": "得 → 德",
+      "borrowed": "得",
+      "original": "德",
+      "meaning": "感激、恩德",
+      "example": "所識窮乏者得我與"
+    },
+    {
+      "id": "T084",
+      "category": "通假字",
+      "term": "與 → 歟",
+      "borrowed": "與",
+      "original": "歟",
+      "meaning": "句末疑問語氣",
+      "example": "所識窮乏者得我與"
+    },
+    {
+      "id": "T085",
+      "category": "通假字",
+      "term": "鄉 → 向",
+      "borrowed": "鄉",
+      "original": "向",
+      "meaning": "從前",
+      "example": "鄉為身死而不受"
+    },
+    {
+      "id": "T086",
+      "category": "通假字",
+      "term": "辯 → 辨",
+      "borrowed": "辯",
+      "original": "辨",
+      "meaning": "辨別",
+      "example": "萬鐘則不辯禮義而受之"
+    },
+    {
+      "id": "T087",
+      "category": "通假字",
+      "term": "材 → 才",
+      "borrowed": "材",
+      "original": "才",
+      "meaning": "才能",
+      "example": "食之不能盡其材"
+    },
+    {
+      "id": "T088",
+      "category": "通假字",
+      "term": "食 → 飼",
+      "borrowed": "食",
+      "original": "飼",
+      "meaning": "餵養",
+      "example": "食馬者不知其能千里而食也"
+    },
+    {
+      "id": "T089",
+      "category": "通假字",
+      "term": "轉 → 囀",
+      "borrowed": "轉",
+      "original": "囀",
+      "meaning": "鳥鳴",
+      "example": "蟬則千轉不窮"
+    },
+    {
+      "id": "T090",
+      "category": "通假字",
+      "term": "支 → 肢",
+      "borrowed": "支",
+      "original": "肢",
+      "meaning": "肢體",
+      "example": "四支僵勁不能動"
+    },
+    {
+      "id": "T091",
+      "category": "通假字",
+      "term": "祗 → 只",
+      "borrowed": "祗",
+      "original": "只",
+      "meaning": "只、僅",
+      "example": "祗辱於奴隸人之手"
+    },
+    {
+      "id": "T092",
+      "category": "通假字",
+      "term": "已 → 以",
+      "borrowed": "已",
+      "original": "以",
+      "meaning": "已經",
+      "example": "固以怪之矣"
+    },
+    {
+      "id": "T093",
+      "category": "通假字",
+      "term": "三 → 參",
+      "borrowed": "三",
+      "original": "參",
+      "meaning": "多次、反覆",
+      "example": "君子博學而日參省乎己"
+    },
+    {
+      "id": "T094",
+      "category": "通假字",
+      "term": "颁 → 斑",
+      "borrowed": "颁",
+      "original": "斑",
+      "meaning": "斑白",
+      "example": "頒白者不負戴於道路矣"
+    },
+    {
+      "id": "T095",
+      "category": "通假字",
+      "term": "阙 → 缺",
+      "borrowed": "阙",
+      "original": "缺",
+      "meaning": "缺失",
+      "example": "必能裨補闕漏"
+    },
+    {
+      "id": "T096",
+      "category": "通假字",
+      "term": "曷 → 何",
+      "borrowed": "曷",
+      "original": "何",
+      "meaning": "何時",
+      "example": "時日曷喪？予及汝偕亡"
+    },
+    {
+      "id": "T097",
+      "category": "通假字",
+      "term": "強 → 僵",
+      "borrowed": "強",
+      "original": "僵",
+      "meaning": "僵硬",
+      "example": "項為之強"
+    },
+    {
+      "id": "T098",
+      "category": "通假字",
+      "term": "匪 → 非",
+      "borrowed": "匪",
+      "original": "非",
+      "meaning": "不是",
+      "example": "匪我愆期，子無良媒"
+    },
+    {
+      "id": "T099",
+      "category": "通假字",
+      "term": "莫 → 暮",
+      "borrowed": "莫",
+      "original": "暮",
+      "meaning": "暮春",
+      "example": "莫春者，春服既成"
+    },
+    {
+      "id": "T100",
+      "category": "通假字",
+      "term": "舍 → 捨",
+      "borrowed": "舍",
+      "original": "捨",
+      "meaning": "捨棄",
+      "example": "舍生而取義者也"
+    },
+    {
+      "id": "A001",
+      "category": "古今異義",
+      "term": "妻子",
+      "ancient_meaning": "妻子和兒女",
+      "modern_meaning": "現代多指丈夫的配偶；「率妻子邑人來此絕境」"
+    },
+    {
+      "id": "A002",
+      "category": "古今異義",
+      "term": "絕境",
+      "ancient_meaning": "與外界隔絕的地方",
+      "modern_meaning": "沒有出路的困境；「來此絕境」"
+    },
+    {
+      "id": "A003",
+      "category": "古今異義",
+      "term": "無論",
+      "ancient_meaning": "更不必說、不用說",
+      "modern_meaning": "表示條件不同而結果不變；「無論魏晉」"
+    },
+    {
+      "id": "A004",
+      "category": "古今異義",
+      "term": "交通",
+      "ancient_meaning": "交錯相通",
+      "modern_meaning": "運輸、郵電等事業；「阡陌交通」"
+    },
+    {
+      "id": "A005",
+      "category": "古今異義",
+      "term": "鮮美",
+      "ancient_meaning": "鮮嫩美麗",
+      "modern_meaning": "食物滋味好；「芳草鮮美」"
+    },
+    {
+      "id": "A006",
+      "category": "古今異義",
+      "term": "不足",
+      "ancient_meaning": "不值得",
+      "modern_meaning": "不夠；「不足為外人道也」"
+    },
+    {
+      "id": "A007",
+      "category": "古今異義",
+      "term": "開張",
+      "ancient_meaning": "擴大、擴展",
+      "modern_meaning": "店鋪開始營業；「誠宜開張聖聽」"
+    },
+    {
+      "id": "A008",
+      "category": "古今異義",
+      "term": "痛恨",
+      "ancient_meaning": "痛心、遺憾",
+      "modern_meaning": "極端憎恨；「未嘗不嘆息痛恨於桓、靈也」"
+    },
+    {
+      "id": "A009",
+      "category": "古今異義",
+      "term": "卑鄙",
+      "ancient_meaning": "地位低微、見識淺陋",
+      "modern_meaning": "品行惡劣；「先帝不以臣卑鄙」"
+    },
+    {
+      "id": "A010",
+      "category": "古今異義",
+      "term": "感激",
+      "ancient_meaning": "感動、奮發",
+      "modern_meaning": "因受人恩惠而感謝；「由是感激」"
+    },
+    {
+      "id": "A011",
+      "category": "古今異義",
+      "term": "可以",
+      "ancient_meaning": "可以憑藉、可用來",
+      "modern_meaning": "表示許可或可能；「可以一戰」"
+    },
+    {
+      "id": "A012",
+      "category": "古今異義",
+      "term": "走",
+      "ancient_meaning": "跑",
+      "modern_meaning": "步行；「扁鵲望桓侯而還走」"
+    },
+    {
+      "id": "A013",
+      "category": "古今異義",
+      "term": "去",
+      "ancient_meaning": "離開、距離",
+      "modern_meaning": "到某處；「去國懷鄉」中為離開"
+    },
+    {
+      "id": "A014",
+      "category": "古今異義",
+      "term": "亡",
+      "ancient_meaning": "逃跑、逃亡",
+      "modern_meaning": "死亡；「今亡亦死」"
+    },
+    {
+      "id": "A015",
+      "category": "古今異義",
+      "term": "走卒",
+      "ancient_meaning": "跑著去辦事的人、僕役",
+      "modern_meaning": "地位低微的差役；今多指供奔走的辦事者"
+    },
+    {
+      "id": "A016",
+      "category": "古今異義",
+      "term": "但",
+      "ancient_meaning": "只、只是",
+      "modern_meaning": "表轉折的連詞「但是」；「但少閒人如吾兩人者耳」"
+    },
+    {
+      "id": "A017",
+      "category": "古今異義",
+      "term": "會計",
+      "ancient_meaning": "聚會商議",
+      "modern_meaning": "財務核算工作；「號令召三老、豪傑與皆來會計事」"
+    },
+    {
+      "id": "A018",
+      "category": "古今異義",
+      "term": "往往",
+      "ancient_meaning": "到處、處處",
+      "modern_meaning": "常常；「旦日，卒中往往語」"
+    },
+    {
+      "id": "A019",
+      "category": "古今異義",
+      "term": "十八九",
+      "ancient_meaning": "十分之八九、大多數",
+      "modern_meaning": "介於十八歲與十九歲等數字；「死者十八九」"
+    },
+    {
+      "id": "A020",
+      "category": "古今異義",
+      "term": "因此",
+      "ancient_meaning": "依靠這個、憑藉這一點",
+      "modern_meaning": "表示因果關係；「因此遂成」需依語境判斷"
+    },
+    {
+      "id": "A021",
+      "category": "古今異義",
+      "term": "以為",
+      "ancient_meaning": "把……當作、認為",
+      "modern_meaning": "認為；古義常有明確賓語；「以為且噬己也」"
+    },
+    {
+      "id": "A022",
+      "category": "古今異義",
+      "term": "其次",
+      "ancient_meaning": "其間、其中",
+      "modern_meaning": "次一等；「其次剔毛髮、嬰金鐵受辱」"
+    },
+    {
+      "id": "A023",
+      "category": "古今異義",
+      "term": "前進",
+      "ancient_meaning": "上前進獻",
+      "modern_meaning": "向前行進；「於是相如前進缶」"
+    },
+    {
+      "id": "A024",
+      "category": "古今異義",
+      "term": "地方",
+      "ancient_meaning": "土地方圓",
+      "modern_meaning": "區域、處所；「地方千里」"
+    },
+    {
+      "id": "A025",
+      "category": "古今異義",
+      "term": "山東",
+      "ancient_meaning": "崤山以東",
+      "modern_meaning": "山東省；「山東豪俊遂並起」"
+    },
+    {
+      "id": "A026",
+      "category": "古今異義",
+      "term": "河南",
+      "ancient_meaning": "黃河以南",
+      "modern_meaning": "河南省；古文依地理語境解讀"
+    },
+    {
+      "id": "A027",
+      "category": "古今異義",
+      "term": "河北",
+      "ancient_meaning": "黃河以北",
+      "modern_meaning": "河北省；古文依地理語境解讀"
+    },
+    {
+      "id": "A028",
+      "category": "古今異義",
+      "term": "中間",
+      "ancient_meaning": "裡面、當中",
+      "modern_meaning": "居中的位置；「中間力拉崩倒之聲」"
+    },
+    {
+      "id": "A029",
+      "category": "古今異義",
+      "term": "可憐",
+      "ancient_meaning": "可愛、值得憐愛",
+      "modern_meaning": "值得同情；「可憐身上衣正單」古詩中也有可愛義"
+    },
+    {
+      "id": "A030",
+      "category": "古今異義",
+      "term": "怨恨",
+      "ancient_meaning": "怨恨、怨望",
+      "modern_meaning": "現代義相近；古文常指心中不滿、怨望"
+    },
+    {
+      "id": "A031",
+      "category": "古今異義",
+      "term": "親戚",
+      "ancient_meaning": "父母兄弟等親屬",
+      "modern_meaning": "親屬及姻親；「寡助之至，親戚畔之」"
+    },
+    {
+      "id": "A032",
+      "category": "古今異義",
+      "term": "犧牲",
+      "ancient_meaning": "祭祀用的牛、羊、豬等",
+      "modern_meaning": "為正義捨棄生命或利益；「犧牲玉帛」"
+    },
+    {
+      "id": "A033",
+      "category": "古今異義",
+      "term": "祭祀",
+      "ancient_meaning": "祭神祖的典禮",
+      "modern_meaning": "現代義相近；古義為祭神、祖先或天地"
+    },
+    {
+      "id": "A034",
+      "category": "古今異義",
+      "term": "犬馬",
+      "ancient_meaning": "自謙稱自己",
+      "modern_meaning": "狗和馬；「臣不勝犬馬怖懼之情」"
+    },
+    {
+      "id": "A035",
+      "category": "古今異義",
+      "term": "美人",
+      "ancient_meaning": "美好的理想或君主（依語境）",
+      "modern_meaning": "容貌美麗的女子；「望美人兮天一方」"
+    },
+    {
+      "id": "A036",
+      "category": "古今異義",
+      "term": "從容",
+      "ancient_meaning": "隨從、跟從的樣子（依文脈）",
+      "modern_meaning": "不慌不忙；古文常見本義是跟隨、陪從"
+    },
+    {
+      "id": "A037",
+      "category": "古今異義",
+      "term": "明年",
+      "ancient_meaning": "第二年",
+      "modern_meaning": "今年的下一年；「明年秋，送客湓浦口」"
+    },
+    {
+      "id": "A038",
+      "category": "古今異義",
+      "term": "於是",
+      "ancient_meaning": "在這時、在此處",
+      "modern_meaning": "表承接或因果的連詞；「於是賓客無不變色離席」"
+    },
+    {
+      "id": "A039",
+      "category": "古今異義",
+      "term": "其實",
+      "ancient_meaning": "它的果實",
+      "modern_meaning": "表示實際情況；「葉徒相似，其實味不同」"
+    },
+    {
+      "id": "A040",
+      "category": "古今異義",
+      "term": "春秋",
+      "ancient_meaning": "年齡、年歲",
+      "modern_meaning": "春季和秋季；「天子春秋鼎盛」"
+    },
+    {
+      "id": "A041",
+      "category": "古今異義",
+      "term": "行李",
+      "ancient_meaning": "出使的人",
+      "modern_meaning": "行旅的箱包；「行李之往來，共其乏困」"
+    },
+    {
+      "id": "A042",
+      "category": "古今異義",
+      "term": "妖怪",
+      "ancient_meaning": "奇異怪異的事物",
+      "modern_meaning": "神怪、怪物；「山有小口，仿佛若有光」中非此義，依語境辨析"
+    },
+    {
+      "id": "A043",
+      "category": "古今異義",
+      "term": "無恙",
+      "ancient_meaning": "沒有疾病、平安",
+      "modern_meaning": "現代仍有平安無事義；古常用作問候語"
+    },
+    {
+      "id": "A044",
+      "category": "古今異義",
+      "term": "形容",
+      "ancient_meaning": "身形、容貌",
+      "modern_meaning": "描述事物的樣子；「形容枯槁」"
+    },
+    {
+      "id": "A045",
+      "category": "古今異義",
+      "term": "顏色",
+      "ancient_meaning": "臉色、容顏",
+      "modern_meaning": "色彩；「顏色憔悴」"
+    },
+    {
+      "id": "A046",
+      "category": "古今異義",
+      "term": "從而",
+      "ancient_meaning": "跟從他、跟著做",
+      "modern_meaning": "表示因果或目的；「吾從而師之」"
+    },
+    {
+      "id": "A047",
+      "category": "古今異義",
+      "term": "不必",
+      "ancient_meaning": "不一定",
+      "modern_meaning": "用不著；「是故弟子不必不如師」"
+    },
+    {
+      "id": "A048",
+      "category": "古今異義",
+      "term": "師者",
+      "ancient_meaning": "以……為師的人",
+      "modern_meaning": "老師；「師者，所以傳道受業解惑也」"
+    },
+    {
+      "id": "A049",
+      "category": "古今異義",
+      "term": "眾人",
+      "ancient_meaning": "一般人、普通人",
+      "modern_meaning": "許多人；「今之眾人，其下聖人也亦遠矣」"
+    },
+    {
+      "id": "A050",
+      "category": "古今異義",
+      "term": "小學",
+      "ancient_meaning": "小的方面學習／小的學問",
+      "modern_meaning": "初等教育階段；「小學而大遺」"
+    },
+    {
+      "id": "A051",
+      "category": "古今異義",
+      "term": "所以",
+      "ancient_meaning": "……的原因；用來……的工具或方法",
+      "modern_meaning": "表示因果；「師者，所以傳道受業解惑也」"
+    },
+    {
+      "id": "A052",
+      "category": "古今異義",
+      "term": "非常",
+      "ancient_meaning": "意外變故、不同尋常的事",
+      "modern_meaning": "程度副詞，十分；「備他盜之出入與非常也」"
+    },
+    {
+      "id": "A053",
+      "category": "古今異義",
+      "term": "扶老",
+      "ancient_meaning": "拐杖",
+      "modern_meaning": "扶持老人；「策扶老以流憩」"
+    },
+    {
+      "id": "A054",
+      "category": "古今異義",
+      "term": "風流",
+      "ancient_meaning": "傑出、英俊有才華",
+      "modern_meaning": "男女情愛或生活放蕩；「大江東去，浪淘盡，千古風流人物」"
+    },
+    {
+      "id": "A055",
+      "category": "古今異義",
+      "term": "風騷",
+      "ancient_meaning": "詩經國風與楚辭離騷；文學才華",
+      "modern_meaning": "舉止輕佻或男女調情；「稍遜風騷」"
+    },
+    {
+      "id": "A056",
+      "category": "古今異義",
+      "term": "逢迎",
+      "ancient_meaning": "迎接",
+      "modern_meaning": "奉承、巴結；「新婦識馬聲，蹑履相逢迎」"
+    },
+    {
+      "id": "A057",
+      "category": "古今異義",
+      "term": "慷慨",
+      "ancient_meaning": "感慨、情緒激昂",
+      "modern_meaning": "大方、不吝嗇；「慷慨有餘哀」"
+    },
+    {
+      "id": "A058",
+      "category": "古今異義",
+      "term": "烈士",
+      "ancient_meaning": "有節操、有抱負的人",
+      "modern_meaning": "為正義犧牲的人；「烈士暮年，壯心不已」"
+    },
+    {
+      "id": "A059",
+      "category": "古今異義",
+      "term": "義士",
+      "ancient_meaning": "仗義、有節操的人",
+      "modern_meaning": "為正義犧牲的人；古今義相近但範圍有別"
+    },
+    {
+      "id": "A060",
+      "category": "古今異義",
+      "term": "夫人",
+      "ancient_meaning": "那個人、此人（指示代詞）",
+      "modern_meaning": "已婚女子的尊稱；「夫人之相與，俯仰一世」"
+    },
+    {
+      "id": "A061",
+      "category": "古今異義",
+      "term": "怡然",
+      "ancient_meaning": "安適愉快的樣子",
+      "modern_meaning": "心情愉快；古今義相近；「怡然自樂」"
+    },
+    {
+      "id": "A062",
+      "category": "古今異義",
+      "term": "從來",
+      "ancient_meaning": "從……以來",
+      "modern_meaning": "一向、一直；「從來幽並客，皆共沙塵老」古詩中用法依句義"
+    },
+    {
+      "id": "A063",
+      "category": "古今異義",
+      "term": "同志",
+      "ancient_meaning": "志趣相同的人",
+      "modern_meaning": "政治組織成員的稱呼，或志同道合者"
+    },
+    {
+      "id": "A064",
+      "category": "古今異義",
+      "term": "間隔",
+      "ancient_meaning": "隔絕、隔開",
+      "modern_meaning": "距離或時間的空隙；「遂與外人間隔」"
+    },
+    {
+      "id": "A065",
+      "category": "古今異義",
+      "term": "斯文",
+      "ancient_meaning": "這種文化、文雅教化",
+      "modern_meaning": "文雅、有禮；「斯是陋室，惟吾德馨」中斯為此"
+    },
+    {
+      "id": "A066",
+      "category": "古今異義",
+      "term": "鴻鵠",
+      "ancient_meaning": "大雁和天鵝，比喻志向遠大者",
+      "modern_meaning": "鴻雁、天鵝；「燕雀安知鴻鵠之志哉」"
+    },
+    {
+      "id": "A067",
+      "category": "古今異義",
+      "term": "因為",
+      "ancient_meaning": "因此、於是（因＋為可分解）",
+      "modern_meaning": "表原因的連詞；文言中常分開解作「因」與「為」"
+    },
+    {
+      "id": "A068",
+      "category": "古今異義",
+      "term": "足下",
+      "ancient_meaning": "對對方的敬稱",
+      "modern_meaning": "腳下；古代書信常用敬稱"
+    },
+    {
+      "id": "A069",
+      "category": "古今異義",
+      "term": "竊",
+      "ancient_meaning": "私下、暗中；謙辭",
+      "modern_meaning": "偷竊；「竊以為」是謙稱自己私下認為"
+    },
+    {
+      "id": "A070",
+      "category": "古今異義",
+      "term": "卑辭",
+      "ancient_meaning": "謙恭的言辭",
+      "modern_meaning": "卑劣的詞語；古文「卑辭厚幣」"
+    },
+    {
+      "id": "A071",
+      "category": "古今異義",
+      "term": "感謝",
+      "ancient_meaning": "感動、感戴；謝罪或道謝",
+      "modern_meaning": "表達謝意；「三顧臣於草廬之中，猥自枉屈，欲以……」依語境"
+    },
+    {
+      "id": "A072",
+      "category": "古今異義",
+      "term": "寡助",
+      "ancient_meaning": "得不到支持",
+      "modern_meaning": "幫助少；「寡助之至」"
+    },
+    {
+      "id": "A073",
+      "category": "古今異義",
+      "term": "慢",
+      "ancient_meaning": "怠慢、輕視",
+      "modern_meaning": "速度低；「傲慢」今義與古義部分相通"
+    },
+    {
+      "id": "A074",
+      "category": "古今異義",
+      "term": "老大",
+      "ancient_meaning": "年紀大",
+      "modern_meaning": "兄弟排行第一；「少小離家老大回」"
+    },
+    {
+      "id": "A075",
+      "category": "古今異義",
+      "term": "憐",
+      "ancient_meaning": "愛、疼愛",
+      "modern_meaning": "同情；「可憐身上衣正單」"
+    },
+    {
+      "id": "A076",
+      "category": "古今異義",
+      "term": "行人",
+      "ancient_meaning": "出使的人、行旅之人",
+      "modern_meaning": "在路上行走的人；「行人駐足聽」依語境"
+    },
+    {
+      "id": "A077",
+      "category": "古今異義",
+      "term": "書記",
+      "ancient_meaning": "書信、文書",
+      "modern_meaning": "記錄或管理文書的人；古文中常指書信、文書"
+    },
+    {
+      "id": "A078",
+      "category": "古今異義",
+      "term": "指示",
+      "ancient_meaning": "指給……看",
+      "modern_meaning": "上級對下級的命令或意見；「請指示王」"
+    },
+    {
+      "id": "A079",
+      "category": "古今異義",
+      "term": "宣言",
+      "ancient_meaning": "揚言、公開宣告",
+      "modern_meaning": "政治文告或宣告；「宣言曰：我見相如，必辱之」"
+    },
+    {
+      "id": "A080",
+      "category": "古今異義",
+      "term": "親近",
+      "ancient_meaning": "親近、信任",
+      "modern_meaning": "距離近或關係密切；「親賢臣，遠小人」"
+    },
+    {
+      "id": "A081",
+      "category": "古今異義",
+      "term": "致意",
+      "ancient_meaning": "表達心意、問候",
+      "modern_meaning": "向人問候；古文常指傳達心意"
+    },
+    {
+      "id": "A082",
+      "category": "古今異義",
+      "term": "養生",
+      "ancient_meaning": "供養活著的人",
+      "modern_meaning": "保養身體；「養生喪死無憾」"
+    },
+    {
+      "id": "A083",
+      "category": "古今異義",
+      "term": "再拜",
+      "ancient_meaning": "拜兩次，表示敬意",
+      "modern_meaning": "再次拜訪或行禮；「謹使臣良奉白璧一雙，再拜獻大王足下」"
+    },
+    {
+      "id": "A084",
+      "category": "古今異義",
+      "term": "祖父",
+      "ancient_meaning": "祖輩和父輩",
+      "modern_meaning": "爺爺；「思厥先祖父，暴霜露，斬荊棘」"
+    },
+    {
+      "id": "A085",
+      "category": "古今異義",
+      "term": "可恨",
+      "ancient_meaning": "可惜、令人惋惜",
+      "modern_meaning": "令人憎恨；「可恨相逢能幾日」依詩句語境可表惋惜"
+    },
+    {
+      "id": "A086",
+      "category": "古今異義",
+      "term": "形勢",
+      "ancient_meaning": "地勢、地形與情況",
+      "modern_meaning": "發展趨勢或局勢；「因其固然」等篇章中常指地勢"
+    },
+    {
+      "id": "A087",
+      "category": "古今異義",
+      "term": "故事",
+      "ancient_meaning": "舊例、先例",
+      "modern_meaning": "有情節的敘事作品；「故事因於世，而備適於事」"
+    },
+    {
+      "id": "A088",
+      "category": "古今異義",
+      "term": "豪傑",
+      "ancient_meaning": "有才能、有氣魄的人",
+      "modern_meaning": "英雄人物；古今義相近，古義常指有權勢或才略者"
+    },
+    {
+      "id": "A089",
+      "category": "古今異義",
+      "term": "可勝",
+      "ancient_meaning": "能夠盡、數得完",
+      "modern_meaning": "能夠取勝；「刑人如恐不勝」勝：盡"
+    },
+    {
+      "id": "A090",
+      "category": "古今異義",
+      "term": "恨",
+      "ancient_meaning": "遺憾、悔恨",
+      "modern_meaning": "憎恨；「未嘗不嘆息痛恨於桓、靈也」"
+    },
+    {
+      "id": "A091",
+      "category": "古今異義",
+      "term": "急",
+      "ancient_meaning": "緊急、迫切；急難",
+      "modern_meaning": "速度快；「先國家之急而後私仇也」"
+    },
+    {
+      "id": "A092",
+      "category": "古今異義",
+      "term": "布衣",
+      "ancient_meaning": "平民百姓",
+      "modern_meaning": "棉布衣服；「布衣之怒，亦免冠徒跣」"
+    },
+    {
+      "id": "A093",
+      "category": "古今異義",
+      "term": "湯",
+      "ancient_meaning": "熱水、開水",
+      "modern_meaning": "食物煮成的湯；「媵人持湯沃灌」"
+    },
+    {
+      "id": "A094",
+      "category": "古今異義",
+      "term": "涕",
+      "ancient_meaning": "眼淚",
+      "modern_meaning": "鼻涕；「臨表涕零」"
+    },
+    {
+      "id": "A095",
+      "category": "古今異義",
+      "term": "股",
+      "ancient_meaning": "大腿",
+      "modern_meaning": "臀部；「屠自後斷其股」"
+    },
+    {
+      "id": "A096",
+      "category": "古今異義",
+      "term": "獄",
+      "ancient_meaning": "案件、訴訟",
+      "modern_meaning": "監獄；「小大之獄，雖不能察」"
+    },
+    {
+      "id": "A097",
+      "category": "古今異義",
+      "term": "國",
+      "ancient_meaning": "國都、城邑",
+      "modern_meaning": "國家；「去國懷鄉」"
+    },
+    {
+      "id": "A098",
+      "category": "古今異義",
+      "term": "左右",
+      "ancient_meaning": "身邊的侍從",
+      "modern_meaning": "左邊和右邊；「左右欲刃相如」"
+    },
+    {
+      "id": "A099",
+      "category": "古今異義",
+      "term": "爪牙",
+      "ancient_meaning": "勇猛得力的武臣",
+      "modern_meaning": "爪子和牙齒；「爪牙之士」"
+    },
+    {
+      "id": "A100",
+      "category": "古今異義",
+      "term": "假",
+      "ancient_meaning": "借助、利用",
+      "modern_meaning": "不真實；「善假於物也」"
+    }
+  ]
+}

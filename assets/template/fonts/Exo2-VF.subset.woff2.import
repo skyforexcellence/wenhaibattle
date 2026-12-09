@@ -2,10 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
+uid="uid://bgr4ipahs1lpy"
+path="res://.godot/imported/Exo2-VF.subset.woff2-817a9ac812bb1a0e6512e90aee5e5b0c.fontdata"
 
 [deps]
 
 source_file="res://assets/template/fonts/Exo2-VF.subset.woff2"
+dest_files=["res://.godot/imported/Exo2-VF.subset.woff2-817a9ac812bb1a0e6512e90aee5e5b0c.fontdata"]
 
 [params]
 
